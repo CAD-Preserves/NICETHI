@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:25:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Colonial West Africa and the Sahel (1880-1975) projected vector map renders fourteen colonial administrative jurisdictions across AOF, British West Africa, Liberia, Togoland and Portuguese Guinea with crisp hydrography, an unobstructed four-column bottom legend, and seven clearly separated white-boxed callouts (Dakar, Conakry, Abidjan, Kumasi, Accra, Lagos, Kano) accurately positioned inside panel bounds.",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Colonial West African trends show A. Regional & Urban Population advancing cleanly on 1M to 100M log ticks, B. Attested Settlement Count peaking near 495 under generous headroom on 0 to 600 ticks, and C. Leading Urban Centres tracking Lagos (1,5M), Abidjan (960k), Ibadan (780k), Accra and Dakar using European decimal numerals (0 to 1,6M) with an unobstructed top-left legend.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=679) matches observed colonial towns to an OLS regression (q=0,88, R^2=0,99) and Zipf reference (q=1) on plain human log ticks (1 to 100; 100 to 1M); right Sub-Regional Density in 1975 ranks ten color-matched horizontal bars with European decimal labels from Southern Nigeria, Lagos (106) and British Gold Coast (46,5) down to AOF French Guinea (14) on 0 to 120 ticks.",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:24:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_nicethi_overview_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Lambert Azimuthal equal-area overview of Sub-Saharan Africa and Western Indian Ocean renders smooth vector polygons for all six macro-regions, crisp Cabo Verde (bottom-left) and Mascarenes (top-right) boxed insets, a clean three-column bottom legend, and eleven unobstructed white-boxed metropolitan callouts (Dakar, Lagos, Khartoum, Addis Ababa, Nairobi, Dar es Salaam, Kinshasa, Luanda, Johannesburg, Cape Town, Antananarivo).",
+      "approved": true
+    },
+    {
+      "file": "fig_02_nicethi_kriged_substrata.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-panel kriged 5-arcminute demographic raster grid (A. 1000BC Early Iron Age & Kushite Nile, B. 1000AD Sahelian, Aksumite & Swahili Cores, C. 1500AD Pre-Atlantic Demographic Peak, D. 1900AD Late Colonial Sub-Admin Baseline) displays smooth magma intensity surfaces over continental hydrography with a shared right-hand colorbar labeled Inhab. / 5' cell using plain human ticks (1, 10, 100, 1k, 10k) and zero clipping.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_nicethi_macro_trajectories.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel macro-demographic trajectory figure shows A. Holocene Trajectory (10000BC-2025) on log ticks (100k to 1B) contrasting NICETHI domain total against attested urban total, B. Historiographic Benchmarks (1600-1965) on 0 to 250M ticks comparing NICETHI against Manning (2014) and Frankema & Jerven (2014), and C. Macro-Regional Growth (1500-2025) across six color-coded series up to 500M with clear top-left legends and headroom.",
+      "approved": true
+    },
+    {
+      "file": "fig_04_nicethi_urban_hierarchy.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel urban hierarchy synthesis pairs A. Rank-Size Evolution Across Five Epochs on log-log human ticks (1 to 10k; 1k to 10M) with bottom-left European-decimal MathText slopes (1000AD q=0,88 through 2020 q=0,92) alongside B. Leading African Metropolises (1800-2025) tracking eight cities (Lagos, Kinshasa, Johannesburg, Nairobi, Khartoum, Addis Ababa, Cape Town, Antananarivo) under an unobstructed two-column top-left legend.",
+      "approved": true
+    }
+  ]
+}

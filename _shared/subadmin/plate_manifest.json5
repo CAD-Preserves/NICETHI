@@ -1,0 +1,308 @@
+{
+  version: "2.0",
+  region: "NICETHI",
+  scope_invariants: {
+    included_territories: [
+      "AGO", "ATF", "BDI", "BEN", "BFA", "BWA", "CAF", "CIV", "CMR", "COD",
+      "COG", "COM", "CPV", "DJI", "ERI", "ETH", "GAB", "GHA", "GIN", "GMB",
+      "GNB", "GNQ", "IOT", "KEN", "LBR", "LSO", "MDG", "MLI", "MOZ", "MUS",
+      "MWI", "MYT", "NAM", "NER", "NGA", "REU", "RWA", "SEN", "SHN", "SLE",
+      "SOM", "SSD", "STP", "SWZ", "SYC", "TCD", "TGO", "TZA", "UGA", "ZAF",
+      "ZMB", "ZWE"
+    ],
+    excluded_territories: ["MRT", "ESH", "SDN"],
+    nicethi_local_plates_only: "histmap/1.data_raw/population_regional/_references/Africa Research Files/ (0 web searches)"
+  },
+  source_precedence: [
+    "hgis_vector",
+    "svg_vector",
+    "raster_traced"
+  ],
+  plates: [
+    // --- TIER 1: LOCAL & ACADEMIC HGIS VECTOR DATASETS ---
+    {
+      plate_id: "tier1_ohm_africa_polities",
+      year: 1500,
+      era: "1000..1958",
+      title: "OpenHistoricalMap (OHM) Africa dated boundary relations (strictly excluding MRT/ESH/SDN, bogus 1880 Upper River Sahara trapezoid, and duplicate Zoutpansberg; including colonial companies, mandates, and Neukamerun 1911-1916)",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/gis/scraped_hgis/ohm_africa_boundaries.geojson"
+    },
+    {
+      plate_id: "tier1_atlas_defacto_z1_fallback",
+      year: 1500,
+      era: "1000..1880",
+      title: "SVEA atlas_defacto Sub-Saharan Africa outer polity fallback (strictly restricted to z=1 fallback where higher-tier traced plates and OHM do not cover; atlas_dejure strictly banned)",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/gis/atlas_defacto_nicethi/defacto_1500.geojson"
+    },
+    {
+      plate_id: "tier1_colonial_africa_envelopes",
+      year: 1915,
+      era: "1890..1950",
+      title: "Academic Historical Atlas Colonial Africa (1895, Berlin Partition 1914, 1915, League of Nations Mandates 1920, 1941, 1950) strictly clipped to NICETHI domain (excl. MRT/ESH/SDN, incl. SSD)",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/gis/scraped_hgis/colonial_borders/colonial_africa_1915.geojson"
+    },
+    {
+      plate_id: "precolonial_l2_provinces_1800_1895",
+      year: 1850,
+      era: "1800..1895",
+      title: "Pre-colonial level-2 regional & tributary divisions traced strictly from local Africa Research Files plates (Abyssinian provinces in abyssinia_1860/1880, Sokoto Emirates & West African provinces in west_africa_1850/1884, and Transkeian/South African units in south_africa_1890); pre-1960 colonial ADM2 without archival plates is marked unattested",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); zero modern geoBoundaries/GADM clustering or back-projection used pre-1960.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/west_africa_1850/west_africa_1850.geojson"
+    },
+    {
+      plate_id: "tier1_modern_52_territories_lineage",
+      year: 2000,
+      era: "1960..2026",
+      title: "geoBoundaries / HDX COD-AB / GADM 4.1 / Natural Earth 10m post-independence ADM1+ADM2 (1960-2026) and contemporary census ADM3 (1995-2026) across NICETHI Sub-Saharan Africa & WIO/Atlantic Island territories (incl. SSD; strictly excl. MRT, ESH, SDN) with legislative split lineage and constant-scope census reconciliation",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/post1950_boundary_lineage.json"
+    },
+
+    // --- TIER 3: HARBINGER v3.2 RASTER-TRACED LOCAL AFRICA RESEARCH FILES PLATES (ZERO WEB SEARCHES) ---
+    {
+      plate_id: "abyssinia_1300",
+      year: 1300,
+      era: "1000..1399",
+      title: "Horn of Africa & Abyssinian Feudatories c. 1300 (Balaw/Medri Bahri, Tigray, Enderta, Beta Israel/Semien, Lasta, Dobe'a, Habesha core Begemder/Amhara/Shoa, Gojjam, Sultanate of Shewa, Damot/Kaffa, Dankali, Mora, Ifat, Sharkha, Dawaro, Hadiya, Arbabni, Dara, Bale, Ajuuraan)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/3. East Africa/Ethiopia/Ethiopia Maps/Map of Ethiopia 1300, unreliable for Somalia.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/abyssinia_1300.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS vectors (no medieval Abyssinian provincial subdivisions exist) and confirmed 0 SVG files in Africa Research Files.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/abyssinia_1300/abyssinia_1300.geojson"
+    },
+    {
+      plate_id: "abyssinia_1510",
+      year: 1510,
+      era: "1400..1799",
+      title: "Solomonic Ethiopian Empire Provinces & Horn of Africa c. 1510 (Bahr/Medri Bahri, Tigray, Enderta, Semien, Dembiya, Lasta, Angot, Begemder, Amhara, Gojjam, Shoa, Ifat, Damot, Wej, Ganz, Inarya, Hadiya, Fategar, Dawaro, Bale, Gumar, Kaffa, Welamo, Dankali, Adal provinces, Ajuuraan)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/3. East Africa/Ethiopia/Ethiopia Maps/Map of Ethiopia 1510, unreliable for Somalia.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/abyssinia_1510.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (only monolithic Ethiopian Empire without internal Tigray/Gojjam/Begemder/Amhara/Shewa/Adal/Kaffa borders) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/abyssinia_1510/abyssinia_1510.geojson"
+    },
+    {
+      plate_id: "abyssinia_1880",
+      year: 1880,
+      era: "1800..1889",
+      title: "North East Africa 1868-1889 (Ajayi & Crowder Historical Atlas of Africa: Empire of Yohannes IV [Tigre/Begemder/Gojjam/Welo], Kingdom of Shawa, Menelik conquests, Goma, Limmu, Jimma-Kakka, Kafa, Gofa, Awsa, Harer)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/3. East Africa/Ethiopia/Ethiopia Maps/Horn of Africa 1800-1935.jpg",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/abyssinia_1880.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (lacks 19th-century pre-Menelik Tigre/Shawa/Kafa/Jimma/Awsa divisions) and confirmed 0 SVGs in Africa Research Files.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/abyssinia_1880/abyssinia_1880.geojson"
+    },
+    {
+      plate_id: "west_africa_1300",
+      year: 1300,
+      era: "1000..1499",
+      title: "West Africa 1200-1400 (Ajayi & Crowder Historical Atlas of Africa: Mali Empire core & provinces, Songhay of the Sunnis, Kanem & Borno, Hausa States)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/1. West Africa/11. Fulbe/Fulbe Maps/West Africa 1200 and 1400.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/west_africa_1300.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/Harvard WorldMap (coarse/overlapping Mali & Kanem shapes) and confirmed 0 SVGs in Africa Research Files.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/west_africa_1300/west_africa_1300.geojson"
+    },
+    {
+      plate_id: "west_africa_1500",
+      year: 1500,
+      era: "1500..1699",
+      title: "West Africa 1500 (Ajayi & Crowder Historical Atlas of Africa: Songhay Empire, Borno, Kanem, Air, Hausa States, Dagomba/Mamprussi, Nupe, Oyo, Igala, Benin, Kwararafa)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/1. West Africa/11. Fulbe/Fulbe Maps/West Africa 1500 and 1600.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/west_africa_1500.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (lacks authentic 1500 Songhay/Hausa/Borno/Nupe/Oyo/Benin/Kwararafa boundaries) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/west_africa_1500/west_africa_1500.geojson"
+    },
+    {
+      plate_id: "west_africa_1700",
+      year: 1700,
+      era: "1700..1799",
+      title: "West Africa c. 1700 (Ajayi & Crowder Historical Atlas of Africa: Senegambia polities [Waalo/Cayor/Baol/Jolof/Sine/Saloum/Takrur/Wuli/Bundu/Bambuk/Khasso], Mali, Wasulu, Kaarta, Segu, Kong, Mossi States, Mamprusi, Dagomba, Gonja, Asante, Borgu, Hausa States, Nupe, Oyo, Yoruba states, Benin, Air)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/1. West Africa/11. Fulbe/Fulbe Maps/West Africa 1700 and 1800.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/west_africa_1700.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (inland exclaves and missing Kaarta/Segu/Kong/Mossi/Asante/Yoruba divisions) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/west_africa_1700/west_africa_1700.geojson"
+    },
+    {
+      plate_id: "bight_benin_1800",
+      year: 1800,
+      era: "1750..1809",
+      title: "Bight of Benin and Central Bilad al-Sudan 1800 (African Diaspora Maps: individual Hausa kingdoms Gobir/Kebbi/Zamfara/Katsina/Daura/Kano/Zazzau, Borno/Kanem/Bagirmi/Mandara, Air/Asben, Songhay, Borgu, Nupe, Oyo Empire, Igala, Dahomey, Ketu, Ijebu, Benin, Dagomba, Gonja, Asante)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/1. West Africa/10. Gulf of Guinea/Gulf of Guinea Maps/Bight of Benin and Central Bilād al-Sūdān, 1800.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/bight_benin_1800.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (lacks separate 1800 Hausa kingdoms, Nupe, Oyo, Igala, Dahomey, Benin, and Asante vectors) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/bight_benin_1800/bight_benin_1800.geojson"
+    },
+    {
+      plate_id: "west_africa_1884",
+      year: 1884,
+      era: "1810..1889",
+      title: "West Africa c. 1884 (Ajayi & Crowder Historical Atlas of Africa: Sokoto Caliphate, Borno, Toucouleur Empire, Masina, Samori Empire, Kenedugu, Futa Jallon, Mossi, Borgu, Dahomey, Empire of Ibadan, Ekiti Parapo, Benin, Asante, Gold Coast Colony, Lagos, Sierra Leone, Liberia, Gambia, Portuguese Guinea, coastal French Senegal)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/1. West Africa/11. Fulbe/Fulbe Maps/West Africa 1850 and 1884.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/west_africa_1884.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM (contains bogus 1880 Upper River Sahara trapezoid instead of authentic 1880s West African states & stations) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/west_africa_1884/west_africa_1884.geojson"
+    },
+    {
+      plate_id: "senegal_1880",
+      year: 1880,
+      era: "1870..1889",
+      title: "Colony of Senegal and Senegambia 1878-1880 (French coastal & Senegal River stations [Saint-Louis/Dakar/Goree/Podor/Bakel/Kayes/Casamance], Protectorats, British Gambia, Cayor, Baol, Saloum, Djolof, Waalo, Dimar, Futa Tooro, Bundu, Khasso, Logo, Natiaga)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/1. West Africa/1. Senegambia/Senegambia Maps/French conquest maps/Senegal-Mali 1879-1880.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/senegal_1880.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); replaces OHM bogus 1880 Upper River Sahara trapezoid with exact 1880 French Senegal stations and Senegambian polities; 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/senegal_1880/senegal_1880.geojson"
+    },
+    {
+      plate_id: "kongo_1650",
+      year: 1650,
+      era: "1500..1799",
+      title: "Kingdom of Kongo Main Provinces 16th-17th Centuries (KongoKing 2014 / Randles 1968: Soyo, Mpemba, Mbamba, Mbata, Nsundi, Mpangu + Loango + Portuguese Angola)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/4. Central and Southern Africa/Central and Southern Africa Maps/The Kongo kingdom in the 16th and 17th centuries.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/kongo_1650.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (only monolithic Kongo outer boundary without Soyo/Mpemba/Mbamba/Mbata/Nsundi/Mpangu provinces) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/kongo_1650/kongo_1650.geojson"
+    },
+    {
+      plate_id: "central_africa_1700",
+      year: 1700,
+      era: "1600..1850",
+      title: "Central Africa 1600-1800 (Ajayi & Crowder Historical Atlas of Africa: Luba Empire, Lunda Empire, Kazembe, Loango, Kongo, Tio, Boma, Kasanje, Ovimbundu, Lozi, Zande/Nzakara, Ngbandi, Tikar, Portuguese Angola)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/4. Central and Southern Africa/Central and Southern Africa Maps/Central Africa 1600-1800.jpg",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/central_africa_1700.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (coarse/overlapping Luba, Lunda, Kazembe, and Kasanje polygons) and confirmed 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/central_africa_1700/central_africa_1700.geojson"
+    },
+    {
+      plate_id: "southern_africa_1750",
+      year: 1750,
+      era: "1600..1799",
+      title: "Political Map of Southern & South-Central Africa 1750 (Rozwi Empire, Maravi [Kalonga/Undi/Lundu], Portuguese Zambezi/Sofala, Lozi, Lunda, Luba, Matamba, Kasanje, Ovimbundu [Mbailundu/Wambu/Viye], Dutch Cape Colony)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/4. Central and Southern Africa/Central and Southern Africa Maps/Political Map of Southern Africa 1750.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/southern_africa_1750.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (lacks authentic Rozwi, Maravi Kalonga/Undi/Lundu, Ovimbundu, and Dutch Cape 1750 borders) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/southern_africa_1750/southern_africa_1750.geojson"
+    },
+    {
+      plate_id: "east_africa_1885",
+      year: 1885,
+      era: "1800..1889",
+      title: "East Africa 1885 (Ajayi & Crowder Historical Atlas of Africa: Bunyoro, Buganda, Nkore, Rwanda, Burundi, Mirambo/Unyanyembe/Nyamwezi, Nyungu-ya-Mawe, Hehe, Mbunga, Sangu, Shambaa, Maasai, Yao, Ngoni, Tippu Tip Sphere, Sultanate of Zanzibar)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/4. Central and Southern Africa/Central and Southern Africa Maps/East Africa 19th Century.jpg",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/east_africa_1885.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (missing 19th-century Great Lakes, Nyamwezi, Hehe, Tippu Tip, and Zanzibar coastal polities) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/east_africa_1885/east_africa_1885.geojson"
+    },
+    {
+      plate_id: "madagascar_merina_1885",
+      year: 1885,
+      era: "1800..1895",
+      title: "Madagascar 1883-1895 (Ajayi & Crowder Historical Atlas of Africa: Merina Kingdom, Boina/Ambongo French Protectorate Claims, Sakalava/Menabe, Bara, Antanosy, Antandroy)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/3. East Africa/Madagascar/Madagascar Maps/Madagascar 19th Century.jpg",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/madagascar_merina_1885.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM (monolithic whole-island Imerina blob omitting Sakalava/Menabe/Boina/Bara divisions) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/madagascar_merina_1885/madagascar_merina_1885.geojson"
+    },
+    {
+      plate_id: "south_africa_1890",
+      year: 1890,
+      era: "1880..1899",
+      title: "South Africa 1885-1894 (Cape Colony, Transkeian Territories [East Griqualand/Tembuland/Transkei/Pondoland], British Bechuanaland, Stellaland, Bechuanaland Protectorate states & Crown Lands, South African Republic, Orange Free State, Basutoland, Natal, Zululand, Swaziland, Tongaland, German South-West Africa, Walvis Bay)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/4. Central and Southern Africa/Central and Southern Africa Maps/South Africa 1885-1894.png",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/south_africa_1890.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (duplicate Zoutpansberg and missing Transkeian Territories, British Bechuanaland, Zululand, and Bechuanaland Protectorate reserves) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/south_africa_1890/south_africa_1890.geojson"
+    },
+    {
+      plate_id: "west_africa_1100",
+      year: 1100,
+      era: "1000..1249",
+      title: "West Africa Before 1200 (Ajayi & Crowder Historical Atlas of Africa Plate 23: Takrur, Ghana/Wagadu Core, Sila/Sosso, Diarra, Gao/Songhay Core, Kanem)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/west_africa_1100.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (no contiguous 1100-1200 West African provincial divisions exist) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/west_africa_1100/west_africa_1100.geojson"
+    },
+    {
+      plate_id: "west_africa_1600",
+      year: 1600,
+      era: "1550..1699",
+      title: "West Africa 1600 (Ajayi & Crowder Historical Atlas of Africa Plate 34: Songhay Successor Provinces, Borno/Kanem, Air, Hausa States, Nupe, Oyo, Benin, Mossi, Kaabu, Jolof)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/west_africa_1600.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (lacks authentic 1600 West African sub-divisions) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/west_africa_1600/west_africa_1600.geojson"
+    },
+    {
+      plate_id: "south_africa_1830",
+      year: 1830,
+      era: "1800..1869",
+      title: "Southern Africa 1798-1848 (Ajayi & Crowder Historical Atlas of Africa Plate 59: Zulu Kingdom, Swazi, Basotho, Ndebele, Gaza, Xhosa/Eastern Frontier, Griqua, Cape Colony)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/south_africa_1830.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (lacks Mfecane/early 19th-century Zulu, Swazi, Basotho, and Cape Colony/Queen Adelaide frontier partitions) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/south_africa_1830/south_africa_1830.geojson"
+    },
+    {
+      plate_id: "west_africa_1850",
+      year: 1850,
+      era: "1810..1879",
+      title: "West Africa c. 1850 (Ajayi & Crowder Historical Atlas of Africa Plate 53: Sokoto Emirates, Masina, Futa Jallon, Futa Tooro, Asante Core & Tributaries, Dahomey, Oyo/Ibadan, Benin, Bornu)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/west_africa_1850.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (omits mid-19th-century Sokoto Emirate and West African provincial subdivisions) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/west_africa_1850/west_africa_1850.geojson"
+    },
+    {
+      plate_id: "abyssinia_1860",
+      year: 1860,
+      era: "1800..1879",
+      title: "North East Africa 1850-1868 (Ajayi & Crowder Historical Atlas of Africa Plate 55: Tewodros II Abyssinia Provinces [Tigray, Begemder, Gojjam, Wollo, Shewa], Kaffa, Harar, Awsa, Bogos/Hamasien)",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/",
+      image_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/raw_sources/plates/abyssinia_1860.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for NICETHI (0 web searches); checked local OHM/HGIS (lacks mid-19th-century Abyssinian imperial & Oromo/Harar subdivisions) and 0 SVGs on disk.",
+      geojson_path: "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/parsed/abyssinia_1860/abyssinia_1860.geojson"
+    }
+  ]
+}

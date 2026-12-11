@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:25:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Western Indian Ocean and Atlantic Islands (500BC-1895) four-panel archipelago atlas pairs A. Madagascar & Western Indian Ocean (five historical Malagasy polities plus Comoros, Seychelles and Mascarenes with unobstructed callouts Mahajanga, Toamasina, Antananarivo, Fianarantsoa, Saint-Denis, Port-Louis) alongside crisp boxed insets B. Cabo Verde Archipelago, C. São Tomé and Príncipe (labeled São Tomé) and D. Saint Helena Island above a clean four-column ten-entry legend.",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel early island trajectories present A. Regional & Urban Population across 1k to 1M log ticks reaching roughly 3M total, B. Attested Settlement Count climbing sharply after 1500 to a peak near 90 on 0 to 100 ticks with clean headroom, and C. Leading Urban Centres tracking Antananarivo (75k), Port-Louis (75k), Saint-Denis (36k), Saint-Pierre and Saint-Paul on 0 to 80k ticks.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=96) fits observed island settlements along an OLS regression (q=0,87, R^2=0,99) beside the Zipf slope (q=1) on plain human log ticks (1 to 100; 100 to 100k); right Sub-Regional Density in 1890 displays ten bars with European decimal labels from Mascarenes (11,9), Comoros Sultanates (10,7) and Kingdom of Imerina (5,9) down to Sakalava Kingdoms (1,36) and Seychelles/Chagos (0) on 0 to 12 ticks.",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "NICETHI",
+  "updated_at_utc": "2026-12-07T14:24:34Z",
+  "entries": [
+    {
+      "year_start": -10000,
+      "year_end": 999,
+      "adm1": "unattested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Pre-1000 CE Palaeolithic, Pastoral Neolithic, Nok/Early Iron Age, Aksumite, and pre-state horizons across Sub-Saharan Africa lack contiguous sub-administrative shard polygons; Stage A HYDE/KK10 kriged substrata are preserved unscaled."
+    },
+    {
+      "year_start": 1000,
+      "year_end": 1799,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Wagadu/Ghana, Takrur, Sosso, Diarra, Mali, Songhai, Kanem-Bornu, Hausa States, Jolof, Kaabu, Oyo, Benin, Kongo, Luba-Lunda, Rozwi, Maravi, Mutapa, Kilwa, Swahili city-states, Aksum/Zagwe/Solomonic Abyssinian provinces, Medri Bahri, Ifat/Adal, and Gumuz/Funj marches attested at ADM1 via Africa Research Files plates and OpenHistoricalMap; contiguous ADM2/ADM3 cadastres unmapped."
+    },
+    {
+      "year_start": 1800,
+      "year_end": 1895,
+      "adm1": "attested",
+      "adm2": "partially_attested",
+      "adm3": "unattested",
+      "reason": "Pre-Partition ADM1 polities (Sokoto Caliphate emirates, Toucouleur/Massina, Asante, Abeokuta/Ibadan, Abyssinia/Ethiopia, Zanzibar, Merina Madagascar, Cape/Natal/Boer Republics) attested at ADM1, with genuine archival L2 provincial plates (Sokoto/West Africa 1850-1884, Abyssinia 1860-1880, South Africa 1885-1894) partially attested at ADM2 via local Africa Research Files plates."
+    },
+    {
+      "year_start": 1896,
+      "year_end": 1959,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Colonial-era ADM1 territories, provinces, and regions (AOF, AEF, Belgian Congo, British East/West/Central/Southern Africa, German/Italian territories, Portuguese Angola/Mozambique/Guinea, Ethiopia) attested at ADM1 with colonial census tabulations; contiguous colonial ADM2 cadastres lacking archival plate polygons are preserved unattested cleanly rather than back-projecting or clustering modern grids."
+    },
+    {
+      "year_start": 1960,
+      "year_end": 1994,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "unattested",
+      "reason": "Post-independence sovereign ADM1 provinces/regions/states and ADM2 districts/departements/counties/cercles attested across Sub-Saharan African polities via legislative lineages, geoBoundaries, GADM 4.1, and UN OCHA COD-AB; modern contemporary ADM3 datasets post-date 1994."
+    },
+    {
+      "year_start": 1995,
+      "year_end": 2026,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "partially_attested",
+      "reason": "Full post-independence ADM1 (~630 units) and ADM2 (~4,500+ units) across all 49 Sub-Saharan African polities paired with 28 contemporary census ADM3 datasets (woredas, communes, sous-prefectures, arrondissements, wards, sub-counties, chiefdoms, payams, collines, umurenge, postos, local municipalities) phased in cleanly from 1995 to 2013 with inland waterbodies excluded."
+    }
+  ]
+}

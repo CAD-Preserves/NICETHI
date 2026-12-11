@@ -1,0 +1,1750 @@
+{
+  "schema_version": "1.0_subadmin_overlap_audit",
+  "region": "NICETHI",
+  "snapshots_checked": 218,
+  "total_units": 623691,
+  "matched_vector_units": 623691,
+  "vector_match_pct": 100.0,
+  "enclave_carves": 157,
+  "sliver_subtractions": 601820,
+  "unresolved_overlaps": 0,
+  "elapsed_sec": 1545.94,
+  "nonzero_snapshots": [
+    {
+      "adm_level": 3,
+      "year": 1995,
+      "matched_units": 2074,
+      "enclave_carves": 0,
+      "sliver_subtractions": 1798,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 1996,
+      "matched_units": 3093,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2365,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 1997,
+      "matched_units": 3496,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2796,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 1998,
+      "matched_units": 3715,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3064,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 1999,
+      "matched_units": 4089,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3491,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2000,
+      "matched_units": 5662,
+      "enclave_carves": 0,
+      "sliver_subtractions": 5245,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2001,
+      "matched_units": 6013,
+      "enclave_carves": 0,
+      "sliver_subtractions": 5731,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2002,
+      "matched_units": 10408,
+      "enclave_carves": 0,
+      "sliver_subtractions": 10081,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2003,
+      "matched_units": 10656,
+      "enclave_carves": 0,
+      "sliver_subtractions": 10276,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2004,
+      "matched_units": 10811,
+      "enclave_carves": 0,
+      "sliver_subtractions": 10511,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2005,
+      "matched_units": 11118,
+      "enclave_carves": 0,
+      "sliver_subtractions": 10541,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2006,
+      "matched_units": 11348,
+      "enclave_carves": 0,
+      "sliver_subtractions": 10723,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2007,
+      "matched_units": 11691,
+      "enclave_carves": 0,
+      "sliver_subtractions": 11102,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2008,
+      "matched_units": 12083,
+      "enclave_carves": 0,
+      "sliver_subtractions": 11540,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2009,
+      "matched_units": 12085,
+      "enclave_carves": 0,
+      "sliver_subtractions": 11540,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2010,
+      "matched_units": 12922,
+      "enclave_carves": 0,
+      "sliver_subtractions": 13407,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2011,
+      "matched_units": 12922,
+      "enclave_carves": 0,
+      "sliver_subtractions": 13407,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2012,
+      "matched_units": 13137,
+      "enclave_carves": 0,
+      "sliver_subtractions": 13599,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2013,
+      "matched_units": 14098,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14139,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2014,
+      "matched_units": 14111,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14154,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2015,
+      "matched_units": 14113,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14158,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2016,
+      "matched_units": 14057,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14089,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2017,
+      "matched_units": 14155,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14186,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2018,
+      "matched_units": 14149,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14174,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2019,
+      "matched_units": 14160,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14182,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2020,
+      "matched_units": 14162,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14190,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2021,
+      "matched_units": 14191,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14246,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2022,
+      "matched_units": 14186,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14241,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2023,
+      "matched_units": 14219,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14276,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2024,
+      "matched_units": 14221,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14278,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2025,
+      "matched_units": 14224,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14283,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 3,
+      "year": 2026,
+      "matched_units": 14224,
+      "enclave_carves": 0,
+      "sliver_subtractions": 14283,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1800,
+      "matched_units": 21,
+      "enclave_carves": 0,
+      "sliver_subtractions": 1,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1810,
+      "matched_units": 31,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1820,
+      "matched_units": 35,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1830,
+      "matched_units": 36,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1840,
+      "matched_units": 44,
+      "enclave_carves": 0,
+      "sliver_subtractions": 4,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1850,
+      "matched_units": 48,
+      "enclave_carves": 0,
+      "sliver_subtractions": 5,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1860,
+      "matched_units": 50,
+      "enclave_carves": 0,
+      "sliver_subtractions": 5,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1870,
+      "matched_units": 46,
+      "enclave_carves": 0,
+      "sliver_subtractions": 9,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1880,
+      "matched_units": 45,
+      "enclave_carves": 0,
+      "sliver_subtractions": 5,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1960,
+      "matched_units": 3436,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2839,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1961,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2835,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1962,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2844,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1963,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2843,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1964,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2845,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1965,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2847,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1966,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2847,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1967,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2846,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1968,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2846,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1969,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2843,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1970,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2844,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1971,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2844,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1972,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2843,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1973,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2844,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1974,
+      "matched_units": 3450,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2844,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1975,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2809,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1976,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2809,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1977,
+      "matched_units": 3481,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2803,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1978,
+      "matched_units": 3481,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2814,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1979,
+      "matched_units": 3481,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2814,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1980,
+      "matched_units": 3481,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2813,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1981,
+      "matched_units": 3481,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2814,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1982,
+      "matched_units": 3481,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2823,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1983,
+      "matched_units": 3481,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2823,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1984,
+      "matched_units": 3478,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2808,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1985,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2808,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1986,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2808,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1987,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2804,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1988,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2804,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1989,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2804,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1990,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2814,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1991,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2805,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1992,
+      "matched_units": 3479,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2821,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1993,
+      "matched_units": 3477,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2814,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1994,
+      "matched_units": 3476,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2829,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1995,
+      "matched_units": 3476,
+      "enclave_carves": 0,
+      "sliver_subtractions": 2844,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1996,
+      "matched_units": 3483,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3434,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1997,
+      "matched_units": 3483,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3427,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1998,
+      "matched_units": 3483,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3427,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 1999,
+      "matched_units": 3492,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3426,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2000,
+      "matched_units": 3492,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3433,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2001,
+      "matched_units": 3492,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3457,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2002,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3440,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2003,
+      "matched_units": 3492,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3511,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2004,
+      "matched_units": 3492,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3511,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2005,
+      "matched_units": 3492,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3512,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2006,
+      "matched_units": 3492,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3513,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2007,
+      "matched_units": 3492,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3520,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2008,
+      "matched_units": 3491,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3530,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2009,
+      "matched_units": 3491,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3529,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2010,
+      "matched_units": 3488,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3559,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2011,
+      "matched_units": 3488,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3574,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2012,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3581,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2013,
+      "matched_units": 3488,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3586,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2014,
+      "matched_units": 3488,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3590,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2015,
+      "matched_units": 3486,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3589,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2016,
+      "matched_units": 3486,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3588,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2017,
+      "matched_units": 3486,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3587,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2018,
+      "matched_units": 3486,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3587,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2019,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3599,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2020,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3600,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2021,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3599,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2022,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3601,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2023,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3601,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2024,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3600,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2025,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3600,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 2,
+      "year": 2026,
+      "matched_units": 3487,
+      "enclave_carves": 0,
+      "sliver_subtractions": 3600,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1000,
+      "matched_units": 15,
+      "enclave_carves": 0,
+      "sliver_subtractions": 8,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1100,
+      "matched_units": 21,
+      "enclave_carves": 0,
+      "sliver_subtractions": 15,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1200,
+      "matched_units": 23,
+      "enclave_carves": 0,
+      "sliver_subtractions": 17,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1300,
+      "matched_units": 34,
+      "enclave_carves": 1,
+      "sliver_subtractions": 22,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1400,
+      "matched_units": 44,
+      "enclave_carves": 1,
+      "sliver_subtractions": 33,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1500,
+      "matched_units": 72,
+      "enclave_carves": 2,
+      "sliver_subtractions": 82,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1600,
+      "matched_units": 93,
+      "enclave_carves": 2,
+      "sliver_subtractions": 88,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1700,
+      "matched_units": 111,
+      "enclave_carves": 4,
+      "sliver_subtractions": 96,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1710,
+      "matched_units": 113,
+      "enclave_carves": 4,
+      "sliver_subtractions": 90,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1720,
+      "matched_units": 116,
+      "enclave_carves": 3,
+      "sliver_subtractions": 91,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1730,
+      "matched_units": 118,
+      "enclave_carves": 3,
+      "sliver_subtractions": 98,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1740,
+      "matched_units": 118,
+      "enclave_carves": 3,
+      "sliver_subtractions": 98,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1750,
+      "matched_units": 119,
+      "enclave_carves": 3,
+      "sliver_subtractions": 103,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1760,
+      "matched_units": 115,
+      "enclave_carves": 3,
+      "sliver_subtractions": 87,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1770,
+      "matched_units": 115,
+      "enclave_carves": 3,
+      "sliver_subtractions": 87,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1780,
+      "matched_units": 125,
+      "enclave_carves": 2,
+      "sliver_subtractions": 79,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1790,
+      "matched_units": 127,
+      "enclave_carves": 3,
+      "sliver_subtractions": 80,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1800,
+      "matched_units": 139,
+      "enclave_carves": 3,
+      "sliver_subtractions": 101,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1810,
+      "matched_units": 147,
+      "enclave_carves": 3,
+      "sliver_subtractions": 101,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1820,
+      "matched_units": 146,
+      "enclave_carves": 3,
+      "sliver_subtractions": 99,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1830,
+      "matched_units": 143,
+      "enclave_carves": 2,
+      "sliver_subtractions": 102,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1840,
+      "matched_units": 147,
+      "enclave_carves": 1,
+      "sliver_subtractions": 89,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1850,
+      "matched_units": 161,
+      "enclave_carves": 2,
+      "sliver_subtractions": 97,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1860,
+      "matched_units": 161,
+      "enclave_carves": 1,
+      "sliver_subtractions": 105,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1870,
+      "matched_units": 148,
+      "enclave_carves": 2,
+      "sliver_subtractions": 84,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1880,
+      "matched_units": 158,
+      "enclave_carves": 3,
+      "sliver_subtractions": 98,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1890,
+      "matched_units": 189,
+      "enclave_carves": 15,
+      "sliver_subtractions": 234,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1900,
+      "matched_units": 192,
+      "enclave_carves": 20,
+      "sliver_subtractions": 393,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1910,
+      "matched_units": 158,
+      "enclave_carves": 9,
+      "sliver_subtractions": 322,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1920,
+      "matched_units": 163,
+      "enclave_carves": 4,
+      "sliver_subtractions": 312,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1930,
+      "matched_units": 168,
+      "enclave_carves": 4,
+      "sliver_subtractions": 308,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1940,
+      "matched_units": 156,
+      "enclave_carves": 3,
+      "sliver_subtractions": 284,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1950,
+      "matched_units": 176,
+      "enclave_carves": 2,
+      "sliver_subtractions": 293,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1951,
+      "matched_units": 176,
+      "enclave_carves": 2,
+      "sliver_subtractions": 293,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1952,
+      "matched_units": 176,
+      "enclave_carves": 2,
+      "sliver_subtractions": 293,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1953,
+      "matched_units": 174,
+      "enclave_carves": 2,
+      "sliver_subtractions": 291,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1954,
+      "matched_units": 167,
+      "enclave_carves": 2,
+      "sliver_subtractions": 277,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1955,
+      "matched_units": 167,
+      "enclave_carves": 2,
+      "sliver_subtractions": 277,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1956,
+      "matched_units": 167,
+      "enclave_carves": 2,
+      "sliver_subtractions": 277,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1957,
+      "matched_units": 169,
+      "enclave_carves": 2,
+      "sliver_subtractions": 280,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1958,
+      "matched_units": 169,
+      "enclave_carves": 2,
+      "sliver_subtractions": 280,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1959,
+      "matched_units": 171,
+      "enclave_carves": 2,
+      "sliver_subtractions": 278,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1960,
+      "matched_units": 178,
+      "enclave_carves": 8,
+      "sliver_subtractions": 296,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1961,
+      "matched_units": 206,
+      "enclave_carves": 1,
+      "sliver_subtractions": 307,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1962,
+      "matched_units": 216,
+      "enclave_carves": 1,
+      "sliver_subtractions": 321,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1963,
+      "matched_units": 213,
+      "enclave_carves": 1,
+      "sliver_subtractions": 312,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1964,
+      "matched_units": 241,
+      "enclave_carves": 1,
+      "sliver_subtractions": 335,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1965,
+      "matched_units": 255,
+      "enclave_carves": 1,
+      "sliver_subtractions": 350,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1966,
+      "matched_units": 260,
+      "enclave_carves": 1,
+      "sliver_subtractions": 365,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1967,
+      "matched_units": 278,
+      "enclave_carves": 1,
+      "sliver_subtractions": 386,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1968,
+      "matched_units": 288,
+      "enclave_carves": 1,
+      "sliver_subtractions": 387,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1969,
+      "matched_units": 290,
+      "enclave_carves": 1,
+      "sliver_subtractions": 384,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1970,
+      "matched_units": 291,
+      "enclave_carves": 1,
+      "sliver_subtractions": 385,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1971,
+      "matched_units": 292,
+      "enclave_carves": 1,
+      "sliver_subtractions": 385,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1972,
+      "matched_units": 296,
+      "enclave_carves": 1,
+      "sliver_subtractions": 389,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1973,
+      "matched_units": 297,
+      "enclave_carves": 1,
+      "sliver_subtractions": 391,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1974,
+      "matched_units": 299,
+      "enclave_carves": 1,
+      "sliver_subtractions": 393,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1975,
+      "matched_units": 312,
+      "enclave_carves": 1,
+      "sliver_subtractions": 393,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1976,
+      "matched_units": 341,
+      "enclave_carves": 1,
+      "sliver_subtractions": 410,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1977,
+      "matched_units": 348,
+      "enclave_carves": 1,
+      "sliver_subtractions": 411,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1978,
+      "matched_units": 360,
+      "enclave_carves": 0,
+      "sliver_subtractions": 414,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1979,
+      "matched_units": 360,
+      "enclave_carves": 0,
+      "sliver_subtractions": 414,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1980,
+      "matched_units": 368,
+      "enclave_carves": 0,
+      "sliver_subtractions": 427,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1981,
+      "matched_units": 369,
+      "enclave_carves": 0,
+      "sliver_subtractions": 431,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1982,
+      "matched_units": 369,
+      "enclave_carves": 0,
+      "sliver_subtractions": 431,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1983,
+      "matched_units": 383,
+      "enclave_carves": 0,
+      "sliver_subtractions": 449,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1984,
+      "matched_units": 390,
+      "enclave_carves": 0,
+      "sliver_subtractions": 455,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1985,
+      "matched_units": 417,
+      "enclave_carves": 0,
+      "sliver_subtractions": 486,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1986,
+      "matched_units": 417,
+      "enclave_carves": 0,
+      "sliver_subtractions": 486,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1987,
+      "matched_units": 430,
+      "enclave_carves": 0,
+      "sliver_subtractions": 493,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1988,
+      "matched_units": 432,
+      "enclave_carves": 0,
+      "sliver_subtractions": 492,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1989,
+      "matched_units": 434,
+      "enclave_carves": 0,
+      "sliver_subtractions": 499,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1990,
+      "matched_units": 443,
+      "enclave_carves": 0,
+      "sliver_subtractions": 512,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1991,
+      "matched_units": 449,
+      "enclave_carves": 0,
+      "sliver_subtractions": 518,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1992,
+      "matched_units": 457,
+      "enclave_carves": 0,
+      "sliver_subtractions": 518,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1993,
+      "matched_units": 467,
+      "enclave_carves": 0,
+      "sliver_subtractions": 524,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1994,
+      "matched_units": 472,
+      "enclave_carves": 0,
+      "sliver_subtractions": 525,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1995,
+      "matched_units": 473,
+      "enclave_carves": 0,
+      "sliver_subtractions": 526,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1996,
+      "matched_units": 495,
+      "enclave_carves": 0,
+      "sliver_subtractions": 552,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1997,
+      "matched_units": 512,
+      "enclave_carves": 0,
+      "sliver_subtractions": 564,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1998,
+      "matched_units": 513,
+      "enclave_carves": 0,
+      "sliver_subtractions": 564,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 1999,
+      "matched_units": 518,
+      "enclave_carves": 0,
+      "sliver_subtractions": 570,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2000,
+      "matched_units": 519,
+      "enclave_carves": 0,
+      "sliver_subtractions": 571,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2001,
+      "matched_units": 520,
+      "enclave_carves": 0,
+      "sliver_subtractions": 572,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2002,
+      "matched_units": 490,
+      "enclave_carves": 0,
+      "sliver_subtractions": 534,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2003,
+      "matched_units": 495,
+      "enclave_carves": 0,
+      "sliver_subtractions": 540,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2004,
+      "matched_units": 496,
+      "enclave_carves": 0,
+      "sliver_subtractions": 541,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2005,
+      "matched_units": 501,
+      "enclave_carves": 0,
+      "sliver_subtractions": 543,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2006,
+      "matched_units": 494,
+      "enclave_carves": 0,
+      "sliver_subtractions": 532,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2007,
+      "matched_units": 494,
+      "enclave_carves": 0,
+      "sliver_subtractions": 532,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2008,
+      "matched_units": 498,
+      "enclave_carves": 0,
+      "sliver_subtractions": 534,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2009,
+      "matched_units": 501,
+      "enclave_carves": 0,
+      "sliver_subtractions": 540,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2010,
+      "matched_units": 517,
+      "enclave_carves": 0,
+      "sliver_subtractions": 554,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2011,
+      "matched_units": 517,
+      "enclave_carves": 0,
+      "sliver_subtractions": 553,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2012,
+      "matched_units": 524,
+      "enclave_carves": 0,
+      "sliver_subtractions": 557,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2013,
+      "matched_units": 563,
+      "enclave_carves": 0,
+      "sliver_subtractions": 586,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2014,
+      "matched_units": 564,
+      "enclave_carves": 0,
+      "sliver_subtractions": 587,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2015,
+      "matched_units": 565,
+      "enclave_carves": 0,
+      "sliver_subtractions": 589,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2016,
+      "matched_units": 582,
+      "enclave_carves": 0,
+      "sliver_subtractions": 626,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2017,
+      "matched_units": 583,
+      "enclave_carves": 0,
+      "sliver_subtractions": 630,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2018,
+      "matched_units": 583,
+      "enclave_carves": 0,
+      "sliver_subtractions": 630,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2019,
+      "matched_units": 589,
+      "enclave_carves": 0,
+      "sliver_subtractions": 636,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2020,
+      "matched_units": 590,
+      "enclave_carves": 0,
+      "sliver_subtractions": 639,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2021,
+      "matched_units": 590,
+      "enclave_carves": 0,
+      "sliver_subtractions": 639,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2022,
+      "matched_units": 591,
+      "enclave_carves": 0,
+      "sliver_subtractions": 645,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2023,
+      "matched_units": 600,
+      "enclave_carves": 0,
+      "sliver_subtractions": 682,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2024,
+      "matched_units": 601,
+      "enclave_carves": 0,
+      "sliver_subtractions": 685,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2025,
+      "matched_units": 601,
+      "enclave_carves": 0,
+      "sliver_subtractions": 685,
+      "unresolved_overlaps": 0
+    },
+    {
+      "adm_level": 1,
+      "year": 2026,
+      "matched_units": 601,
+      "enclave_carves": 0,
+      "sliver_subtractions": 685,
+      "unresolved_overlaps": 0
+    }
+  ]
+}

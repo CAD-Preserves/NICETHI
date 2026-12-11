@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:24:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Early Modern West Africa, Equatoria and Angola (1500AD-1885) equal-area vector map renders twelve historical kingdoms and state zones (Wolof, Sierra Leone, Asante, Dahomey, Oyo, Niger Delta, Bamum, Loango, Kongo/Ndongo, Ovimbundu, Kuba, Luba) with zero modern 2025 borders, a four-column twelve-entry bottom legend, and six unobstructed white-boxed callouts (Salaga, Bida, Ibadan, Savi, Benin City, Mbanza Congo).",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Atlantic West and Equatorial trends show A. Regional & Urban Population (1500-1885) tracking regional totals near 20M-30M and urban totals near 1M-2M on 1M to 100M log ticks, B. Attested Settlement Count peaking near 205 on 0 to 240 ticks, and C. Leading Urban Centres charting Ibadan (peaking near 200k), Abeokuta, Old Oyo, Ilorin and Savi on 0 to 240k ticks with clean headroom.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=299) pairs observed settlements with an OLS fit (q=0,81, R^2=0,98) and Zipf reference (q=1) on plain log ticks (1 to 100; 1k to 100k); right Sub-Regional Density in 1880 displays ten color-coded bars with European decimal labels from Niger Delta States, Arochukwu (13,8) and Oyo Empire, Yorubaland (11,4) down to Luba Empire, Lunda (1,77) on 0 to 16 ticks.",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,1037 @@
+{
+  "project": "NICETHI",
+  "version": "1.0_academic_hgis_zero_scanline",
+  "anti_anachronism_verified": true,
+  "zero_scanline_method": "vectorised_shapely_contains_xy",
+  "atlas_defacto_z_index": 1,
+  "total_hyde_years": 128,
+  "hyde_years": [
+    -10000,
+    -9000,
+    -8000,
+    -7000,
+    -6000,
+    -5000,
+    -4000,
+    -3000,
+    -2000,
+    -1000,
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000,
+    1100,
+    1200,
+    1300,
+    1400,
+    1500,
+    1600,
+    1700,
+    1710,
+    1720,
+    1730,
+    1740,
+    1750,
+    1760,
+    1770,
+    1780,
+    1790,
+    1800,
+    1810,
+    1820,
+    1830,
+    1840,
+    1850,
+    1860,
+    1870,
+    1880,
+    1890,
+    1900,
+    1910,
+    1920,
+    1930,
+    1940,
+    1950,
+    1951,
+    1952,
+    1953,
+    1954,
+    1955,
+    1956,
+    1957,
+    1958,
+    1959,
+    1960,
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "distinct_geometry_regimes": 86,
+  "generated_snapshots": {
+    "-10000": {
+      "regime": "R01_PREHISTORIC",
+      "unit_count": 81,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "-9000": {
+      "regime": "R01_PREHISTORIC",
+      "unit_count": 81,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "-8000": {
+      "regime": "R01_PREHISTORIC",
+      "unit_count": 81,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "-7000": {
+      "regime": "R01_PREHISTORIC",
+      "unit_count": 81,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "-6000": {
+      "regime": "R01_PREHISTORIC",
+      "unit_count": 81,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "-5000": {
+      "regime": "R01_PREHISTORIC",
+      "unit_count": 81,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "-4000": {
+      "regime": "R01_PREHISTORIC",
+      "unit_count": 81,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "-3000": {
+      "regime": "R01_PREHISTORIC",
+      "unit_count": 81,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "-2000": {
+      "regime": "R02_ANCIENT_-2000",
+      "unit_count": 83,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "-1000": {
+      "regime": "R02_ANCIENT_-1000",
+      "unit_count": 146,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "0": {
+      "regime": "R02_ANCIENT_0",
+      "unit_count": 150,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "100": {
+      "regime": "R03_MEDIAEVAL_100",
+      "unit_count": 153,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "200": {
+      "regime": "R03_MEDIAEVAL_200",
+      "unit_count": 157,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "300": {
+      "regime": "R03_MEDIAEVAL_300",
+      "unit_count": 157,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "400": {
+      "regime": "R03_MEDIAEVAL_400",
+      "unit_count": 157,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "500": {
+      "regime": "R03_MEDIAEVAL_500",
+      "unit_count": 158,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "600": {
+      "regime": "R03_MEDIAEVAL_600",
+      "unit_count": 158,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "700": {
+      "regime": "R03_MEDIAEVAL_700",
+      "unit_count": 162,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "800": {
+      "regime": "R03_MEDIAEVAL_800",
+      "unit_count": 164,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "900": {
+      "regime": "R03_MEDIAEVAL_900",
+      "unit_count": 163,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1000": {
+      "regime": "R03_MEDIAEVAL_1000",
+      "unit_count": 158,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1100": {
+      "regime": "R03_MEDIAEVAL_1100",
+      "unit_count": 165,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1200": {
+      "regime": "R03_MEDIAEVAL_1200",
+      "unit_count": 166,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1300": {
+      "regime": "R03_MEDIAEVAL_1300",
+      "unit_count": 187,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1400": {
+      "regime": "R03_MEDIAEVAL_1400",
+      "unit_count": 195,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1500": {
+      "regime": "R04_EMOD_1500",
+      "unit_count": 220,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1600": {
+      "regime": "R04_EMOD_1600",
+      "unit_count": 211,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1700": {
+      "regime": "R04_EMOD_1700",
+      "unit_count": 220,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1710": {
+      "regime": "R04_EMOD_1700",
+      "unit_count": 220,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1720": {
+      "regime": "R04_EMOD_1700",
+      "unit_count": 220,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1730": {
+      "regime": "R04_EMOD_1700",
+      "unit_count": 220,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1740": {
+      "regime": "R04_EMOD_1700",
+      "unit_count": 220,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1750": {
+      "regime": "R04_EMOD_1750",
+      "unit_count": 239,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1760": {
+      "regime": "R04_EMOD_1750",
+      "unit_count": 239,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1770": {
+      "regime": "R04_EMOD_1750",
+      "unit_count": 239,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1780": {
+      "regime": "R04_EMOD_1750",
+      "unit_count": 239,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1790": {
+      "regime": "R04_EMOD_1750",
+      "unit_count": 239,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1800": {
+      "regime": "R05_PRECOL_1800",
+      "unit_count": 242,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1810": {
+      "regime": "R05_PRECOL_1800",
+      "unit_count": 242,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1820": {
+      "regime": "R05_PRECOL_1800",
+      "unit_count": 242,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1830": {
+      "regime": "R05_PRECOL_1800",
+      "unit_count": 242,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1840": {
+      "regime": "R05_PRECOL_1850",
+      "unit_count": 288,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1850": {
+      "regime": "R05_PRECOL_1850",
+      "unit_count": 288,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1860": {
+      "regime": "R05_PRECOL_1850",
+      "unit_count": 288,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1870": {
+      "regime": "R05_PRECOL_1850",
+      "unit_count": 288,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1880": {
+      "regime": "R06_SCRAMBLE_1885",
+      "unit_count": 272,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1890": {
+      "regime": "R06_SCRAMBLE_1885",
+      "unit_count": 272,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 0
+    },
+    "1900": {
+      "regime": "R06_COLONIAL_1914",
+      "unit_count": 313,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 1
+    },
+    "1910": {
+      "regime": "R06_COLONIAL_1914",
+      "unit_count": 313,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 1
+    },
+    "1920": {
+      "regime": "R07_MANDATES_1925",
+      "unit_count": 296,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 1
+    },
+    "1930": {
+      "regime": "R07_MANDATES_1925",
+      "unit_count": 296,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 1
+    },
+    "1940": {
+      "regime": "R07_COLONIAL_1940",
+      "unit_count": 279,
+      "covered_pixels": 290626,
+      "coverage_pct": 99.992,
+      "scanline_glitches": 1
+    },
+    "1950": {
+      "regime": "R08_MOD_1950",
+      "unit_count": 322,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1951": {
+      "regime": "R08_MOD_1950",
+      "unit_count": 322,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1952": {
+      "regime": "R08_MOD_1952",
+      "unit_count": 322,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1953": {
+      "regime": "R08_MOD_1953",
+      "unit_count": 322,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1954": {
+      "regime": "R08_MOD_1954",
+      "unit_count": 328,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1955": {
+      "regime": "R08_MOD_1955",
+      "unit_count": 340,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1956": {
+      "regime": "R08_MOD_1956",
+      "unit_count": 340,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1957": {
+      "regime": "R08_MOD_1957",
+      "unit_count": 352,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1958": {
+      "regime": "R08_MOD_1958",
+      "unit_count": 359,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1959": {
+      "regime": "R08_MOD_1959",
+      "unit_count": 359,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1960": {
+      "regime": "R08_MOD_1960",
+      "unit_count": 492,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1961": {
+      "regime": "R08_MOD_1961",
+      "unit_count": 507,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1962": {
+      "regime": "R08_MOD_1962",
+      "unit_count": 526,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1963": {
+      "regime": "R08_MOD_1963",
+      "unit_count": 529,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1964": {
+      "regime": "R08_MOD_1964",
+      "unit_count": 529,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1965": {
+      "regime": "R08_MOD_1965",
+      "unit_count": 529,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1966": {
+      "regime": "R08_MOD_1966",
+      "unit_count": 532,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1967": {
+      "regime": "R08_MOD_1967",
+      "unit_count": 546,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1968": {
+      "regime": "R08_MOD_1968",
+      "unit_count": 546,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1969": {
+      "regime": "R08_MOD_1968",
+      "unit_count": 546,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1970": {
+      "regime": "R08_MOD_1970",
+      "unit_count": 546,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1971": {
+      "regime": "R08_MOD_1971",
+      "unit_count": 547,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1972": {
+      "regime": "R08_MOD_1971",
+      "unit_count": 547,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1973": {
+      "regime": "R08_MOD_1973",
+      "unit_count": 548,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1974": {
+      "regime": "R08_MOD_1974",
+      "unit_count": 555,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1975": {
+      "regime": "R08_MOD_1975",
+      "unit_count": 555,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1976": {
+      "regime": "R08_MOD_1976",
+      "unit_count": 559,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1977": {
+      "regime": "R08_MOD_1977",
+      "unit_count": 560,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1978": {
+      "regime": "R08_MOD_1978",
+      "unit_count": 560,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1979": {
+      "regime": "R08_MOD_1978",
+      "unit_count": 560,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1980": {
+      "regime": "R08_MOD_1980",
+      "unit_count": 561,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1981": {
+      "regime": "R08_MOD_1981",
+      "unit_count": 561,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1982": {
+      "regime": "R08_MOD_1982",
+      "unit_count": 561,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1983": {
+      "regime": "R08_MOD_1983",
+      "unit_count": 561,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1984": {
+      "regime": "R08_MOD_1984",
+      "unit_count": 562,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1985": {
+      "regime": "R08_MOD_1984",
+      "unit_count": 562,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1986": {
+      "regime": "R08_MOD_1984",
+      "unit_count": 562,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1987": {
+      "regime": "R08_MOD_1987",
+      "unit_count": 565,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1988": {
+      "regime": "R08_MOD_1988",
+      "unit_count": 567,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1989": {
+      "regime": "R08_MOD_1988",
+      "unit_count": 567,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1990": {
+      "regime": "R08_MOD_1990",
+      "unit_count": 578,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1991": {
+      "regime": "R08_MOD_1991",
+      "unit_count": 588,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1992": {
+      "regime": "R08_MOD_1992",
+      "unit_count": 589,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1993": {
+      "regime": "R08_MOD_1993",
+      "unit_count": 589,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1994": {
+      "regime": "R08_MOD_1994",
+      "unit_count": 602,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1995": {
+      "regime": "R08_MOD_1995",
+      "unit_count": 603,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1996": {
+      "regime": "R08_MOD_1996",
+      "unit_count": 614,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1997": {
+      "regime": "R08_MOD_1997",
+      "unit_count": 616,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1998": {
+      "regime": "R08_MOD_1998",
+      "unit_count": 617,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "1999": {
+      "regime": "R08_MOD_1999",
+      "unit_count": 622,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2000": {
+      "regime": "R08_MOD_2000",
+      "unit_count": 623,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2001": {
+      "regime": "R08_MOD_2001",
+      "unit_count": 623,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2002": {
+      "regime": "R08_MOD_2002",
+      "unit_count": 625,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2003": {
+      "regime": "R08_MOD_2003",
+      "unit_count": 627,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2004": {
+      "regime": "R08_MOD_2003",
+      "unit_count": 627,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2005": {
+      "regime": "R08_MOD_2003",
+      "unit_count": 627,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2006": {
+      "regime": "R08_MOD_2003",
+      "unit_count": 627,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2007": {
+      "regime": "R08_MOD_2003",
+      "unit_count": 627,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2008": {
+      "regime": "R08_MOD_2008",
+      "unit_count": 631,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2009": {
+      "regime": "R08_MOD_2008",
+      "unit_count": 631,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2010": {
+      "regime": "R08_MOD_2010",
+      "unit_count": 647,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2011": {
+      "regime": "R08_MOD_2011",
+      "unit_count": 648,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2012": {
+      "regime": "R08_MOD_2012",
+      "unit_count": 654,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2013": {
+      "regime": "R08_MOD_2013",
+      "unit_count": 693,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2014": {
+      "regime": "R08_MOD_2013",
+      "unit_count": 693,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2015": {
+      "regime": "R08_MOD_2015",
+      "unit_count": 709,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2016": {
+      "regime": "R08_MOD_2016",
+      "unit_count": 709,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2017": {
+      "regime": "R08_MOD_2017",
+      "unit_count": 709,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2018": {
+      "regime": "R08_MOD_2017",
+      "unit_count": 709,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2019": {
+      "regime": "R08_MOD_2019",
+      "unit_count": 709,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2020": {
+      "regime": "R08_MOD_2020",
+      "unit_count": 713,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2021": {
+      "regime": "R08_MOD_2020",
+      "unit_count": 713,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2022": {
+      "regime": "R08_MOD_2020",
+      "unit_count": 713,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2023": {
+      "regime": "R08_MOD_2023",
+      "unit_count": 713,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2024": {
+      "regime": "R08_MOD_2023",
+      "unit_count": 713,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    },
+    "2025": {
+      "regime": "R08_MOD_2023",
+      "unit_count": 713,
+      "covered_pixels": 290648,
+      "coverage_pct": 100.0,
+      "scanline_glitches": 0
+    }
+  }
+}

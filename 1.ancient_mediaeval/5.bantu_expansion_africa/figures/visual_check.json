@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:24:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "The Bantu Expansion Across Sub-Saharan Africa (1000BC-1500AD) equal-area map depicts twelve historical migration and cultural zones (Cameroon Grassfields, Great Lakes Urewe, Inner/Lower Congo, Upemba, Swahili City-States, Zambezi/Maravi, Mapungubwe/Great Zimbabwe, Highveld Sotho-Tswana, Khoekhoe/San) with zero modern borders, a four-column legend, and seven unobstructed callouts (Owo, Nembe, Mbanza Congo, Muqdisho, Mombasa, Kilwa Kisiwani, Great Zimbabwe).",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Bantu expansion trends show A. Regional & Urban Population climbing from roughly 800k to 18M on 1k to 10M log ticks, B. Attested Settlement Count rising steadily to a peak near 79 on 0 to 80 ticks with clean headroom, and C. Leading Urban Centres tracking Mbanza Congo (38k), Muqdisho (25k), Great Zimbabwe (20k), Owo (19k) and Kilwa Kisiwani (15k) across 0 to 45k ticks.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=141) plots observed Bantu-sphere settlements against an OLS fit (q=0,88, R^2=0,94) and Zipf slope (q=1) on plain human log ticks (1 to 100; 100 to 100k); right Sub-Regional Density in 1500AD displays ten horizontal bars with European decimal labels led by Cameroon Grassfields (4,49) and Great Lakes Urewe Core (3,42) down to Mapungubwe, Great Zimbabwe (0,73) on 0 to 4,5 ticks.",
+      "approved": true
+    }
+  ]
+}

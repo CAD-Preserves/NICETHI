@@ -1,0 +1,260 @@
+{
+  "approved_at": "2026-12-07T14:44:11.593Z",
+  "auditor_conv_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "west_africa_1100",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1100.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:06.438Z",
+      "source": "Ajayi, J. F. A. & Crowder, M. (1985), Historical Atlas of Africa, Plate 23 (West Africa Before 1200); Levtzion, N. (1973), Ancient Ghana and Mali",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "abyssinia_west_africa_1300",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1300.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:06.505Z",
+      "source": "Taddesse Tamrat (1972), Church and State in Ethiopia 1270-1527; Ajayi, J. F. A. & Crowder, M. (1985), Historical Atlas of Africa; Levtzion, N. (1973)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "abyssinia_west_africa_1500_1600",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1600.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:06.572Z",
+      "source": "Huntingford, G. W. B. (1965), The Glorious Victories of Amda Seyon; Ajayi, J. F. A. & Crowder, M. (1985), Plate 34 (West Africa 1600); Hunwick, J. O. (1999), Timbuktu and the Songhay Empire",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "kongo_central_southern_1650_1750",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1700.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:06.642Z",
+      "source": "Randles, W. G. L. (1968) & Thornton, J. K. (1983), Kingdom of Kongo; Vansina, J. (1966) & Thornton, J. K. (1998), Central Africa; Barry, B. (1998), Senegambia; Alpers, E. A. (1975) & Newitt, M. (1995), Mozambique & East Central Africa",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "prepartition_africa_1800_1885",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1800.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1830.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1860.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1880.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:06.698Z",
+      "source": "Ajayi, J. F. A. & Crowder, M. (1985), Plates 53/55/59; Law, R. (1977), The Oyo Empire; Last, M. (1967), The Sokoto Caliphate; Rubenson, S. (1976), Survival of Ethiopian Independence; Marcus, H. G. (1994); Sheriff, A. (1987); Campbell, G. (2005); Omer-Cooper, J. D. (1966)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "colonial_africa_1885_1959",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1890.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1930.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1950.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:06.755Z",
+      "source": "Ajayi, J. F. A. & Crowder, M. (1985), Historical Atlas of Africa; Herbst, J. (2000), States and Power in Africa; Davenport, T. R. H. & Saunders, C. (2000), South Africa; Law, G. (1999-2016), Statoids",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "ohm_africa_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1930.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1975.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:31.229Z",
+      "source": "OpenHistoricalMap (OHM) Historical Administrative Boundary Relations for Africa",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "postcolonial_adm1_lineage_gadm_gb_codab",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1960.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1975.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:31.304Z",
+      "source": "Statoids & Official National Gazetteers Post-1950 Legislative Boundary Lineage; geoBoundaries Global Administrative Zones (ADM1); UN OCHA COD-AB; Database of Global Administrative Areas (GADM 4.1)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "precolonial_adm2_west_abyssinia_1800_1884",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1800.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1830.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1860.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1880.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1890.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:31.367Z",
+      "source": "Ajayi, J. F. A. & Crowder, M. (1985), Plates 53 & 55; Last, M. (1967), Sokoto Caliphate Emirates; Marcus, H. G. (1994) & Huntingford, G. W. B. (1965), Ethiopian Provinces",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "modern_adm2_gadm_gb_codab",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1960.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1975.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1990.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_2015.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:31.440Z",
+      "source": "geoBoundaries Global Administrative Zones (ADM2); UN OCHA Common Operational Datasets (COD-AB); Database of Global Administrative Areas (GADM 4.1)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "postcolonial_adm3_geoboundaries_gadm",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm3/NICETHI_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm3/NICETHI_adm3_2015.png",
+        "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm3/NICETHI_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T14:33:31.509Z",
+      "source": "Runfola, D. et al. (2020), geoBoundaries Global Database of Political Administrative Boundaries (ADM3), William & Mary geoLab; Database of Global Administrative Areas (GADM 4.1) Level 3",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "NICETHI",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 verified all 5 defect classes resolved across ADM1/2/3 PNGs, qa_adm* rasters, G_audit (L1=109/73.5%, L2=77/73.0%, L3=32/19.2%, enum=70.4%), E_audit (errors=0, sharp_frame_cutoffs=0), audit_areal_masks (errors=0), and clean workspace hygiene; colonial_cercles_districts_1885_1959 cleanly removed from data/rasters/attestation and pruned from lock."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T05:15:20.829Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "precolonial_adm2_west_abyssinia_1800_1884",
+      "notes": "Verified NICETHI_adm2_1800, 1850, 1880 and qa_adm2_1800/1850/1880: 1850 ADM2 includes Turco-Egyptian Sudan inside excluded SDN territory while Cape Colony ADM2 drostdyen/divisions claimed in manifest/attestation are absent.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1850.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T05:15:20.898Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "colonial_cercles_districts_1885_1959",
+      "notes": "CRITICAL REJECT on NICETHI_adm2_1900/1930/1950 and qa_adm2_1890/1900/1930/1950: 1705-2017 modern GADM/geoBoundaries ADM2 divisions leak directly into 1950; 1890-1930 rename modern polygons with Cercle (O. R. Tambo Cercle, Awsi Rasu Zone 1 Cercle, Siti Cercle, Bafwasende Cercle); Dinguiraye 9.4M in 1890 and Borgu/Gassol 7.4M in 1950.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1950.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:50.519Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "west_africa_1100",
+      "notes": "Round 2 verified NICETHI_adm1_1100.png: Awdaghust and Tagant Mar is cleanly clipped at the NICETHI/MRT border with zero leakage into Morocco or Western Sahara.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1100.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:50.589Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "abyssinia_west_africa_1300",
+      "notes": "Round 2 verified NICETHI_adm1_1300.png: 34 divisions cleanly separate Manden, Songhay, Kanem, Bornu, Habesha Core, Bale, Kilwa, and Great Zimbabwe with organic voids.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1300.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:50.650Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "abyssinia_west_africa_1500_1600",
+      "notes": "Round 2 verified NICETHI_adm1_1500.png and 1600: precolonial West Africa, Kongo, Abyssinia, and Swahili polities cleanly delineated without modern boundary leakage.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1500.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:50.713Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "kongo_central_southern_1650_1750",
+      "notes": "Round 2 verified NICETHI_adm1_1700.png: 118 divisions across Kongo, Lunda, Luvale, Butua, Kalonga, Kilwa, Cape/Stellenbosch, and West Africa cleanly rendered.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1700.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:50.770Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "prepartition_africa_1800_1885",
+      "notes": "Round 2 verified NICETHI_adm1_1800..1880: Cape Colony, Sokoto Emirates, Oyo, Abyssinia, and Imerina cleanly traced from local Africa Research Files plates.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:50.829Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "colonial_africa_1885_1959",
+      "notes": "Round 2 verified NICETHI_adm1_1890.png, qa_adm1_1890.png, 1930, and qa_adm1_1930.png: Mahdist Kordofan and Darfur in excluded SDN removed; colonial ADM1 clean.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1890.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:50.889Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "ohm_africa_adm1",
+      "notes": "Round 2 verified NICETHI_adm1_1930.png and qa_adm1_1930.png: 193 divisions (168/168 raster enumerated, null=0) across AOF, AEF, Belgian Congo, Tanganyika, and South Africa.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1930.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:50.946Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "postcolonial_adm1_lineage_gadm_gb_codab",
+      "notes": "Round 2 verified NICETHI_adm1_1960.png, qa_adm1_1960.png (178/178, null=0 incl. Northern & Southern Rhodesia), and 2024 (601/601, null=0); zero excluded SDN polygons.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm1/NICETHI_adm1_1960.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:51.015Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "precolonial_adm2_west_abyssinia_1800_1884",
+      "notes": "Round 2 verified NICETHI_adm2_1850.png, 1890.png, and qa_adm2_1890.png: Turco-Egyptian Sudan removed; Dinguiraye fixed to 477k; genuine archival South Africa & West Africa L2 only; 1896-1959 unattested.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1890.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:51.089Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "modern_adm2_gadm_gb_codab",
+      "notes": "Round 2 verified NICETHI_adm2_1960.png, qa_adm2_1960.png (3436/3436, null=0 incl. COD & BWA), qa_adm2_2000.png (CAR/SSD hole sealed), and 2024 (3487/3487, null=0); zero Cercle labels.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm2/NICETHI_adm2_1960.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T14:36:51.150Z",
+      "auditor_id": "26ea6d3b-60fb-46ec-9429-aa796e9d9d8f",
+      "layer_id": "postcolonial_adm3_geoboundaries_gadm",
+      "notes": "Round 2 verified NICETHI_adm3_2000/2015/2024.png and qa_adm3_2000/2010/2024.png: Lake Victoria & Lake Albert stripped cleanly, Teltele fixed (71k/86k/102k), and ADM3 gated cleanly at 1995+.",
+      "png": "histmap/1.data_raw/population_regional/NICETHI/_shared/subadmin/qa_visuals/adm3/NICETHI_adm3_2024.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "45d4d846-bf60-4de9-bcd6-abc6030f78d7"
+}

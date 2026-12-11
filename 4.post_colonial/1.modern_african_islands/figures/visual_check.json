@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:26:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Modern African Ocean Islands (1890-2026) four-panel archipelago atlas pairs A. Madagascar & Western Indian Ocean (Madagascar sub-admin regions plus Comoros, Mayotte, Seychelles, Réunion, Mauritius, Chagos and Îles Éparses with clean callouts Mahajanga, Toamasina, Antananarivo, Antsirabe, Toliara, Port-Louis) alongside crisp insets B. Cabo Verde (Mindelo, Praia), C. São Tomé and Príncipe (Sao Tome) and D. Saint Helena Island above a ten-entry legend.",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Modern African Islands trends present A. Regional & Urban Population climbing smoothly across 100k to 100M log ticks, B. Attested Settlement Count rising from 27 to a peak near 196 on 0 to 200 ticks with generous headroom, and C. Leading Urban Centres tracking Antananarivo (3,5M), Port-Louis, Toamasina, Mahajanga and Antsirabe across 0 to 4M ticks with clear top-left legends.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=210) plots modern island settlements along an OLS fit (q=0,92, R^2=0,98) and Zipf slope (q=1) on plain human log ticks (1 to 100; 100 to 1M); right Sub-Regional Density in 2025 displays ten horizontal bars led by Analamanga (264), Grande Comore (237) and Anjouan and Moheli (194) down to Vatovavy-Fitovinany (86) on 0 to 320 ticks with clean headroom.",
+      "approved": true
+    }
+  ]
+}

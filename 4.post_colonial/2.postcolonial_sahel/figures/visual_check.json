@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:26:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Post-Colonial Sahel States (1960-2026) equal-area vector map delineates seven independent nations (Niger, Mali, Mauritania, Chad, Burkina Faso, Senegal, The Gambia) with crisp sub-national administrative divisions, an unobstructed three-column bottom legend, and seven clearly separated white-boxed callouts (Nouakchott, Dakar, Bamako, Ouagadougou, Niamey, Katsina, Ndjamena) accurately positioned within panel bounds.",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Post-Colonial Sahel trajectories display A. Regional & Urban Population climbing smoothly across 1M to 100M log ticks, B. Attested Settlement Count peaking near 2,85k on European-decimal ticks (0 to 3,2k) with clean headroom, and C. Leading Urban Centres tracking Dakar (4,4M), Bamako (4,2M), Ouagadougou (3,4M), Ndjamena (2M) and Nouakchott (1,5M) across 0 to 4,5M ticks.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=2.951) follows a crisp log-log hierarchy matching the OLS regression (q=0,98, R^2=0,99) and Zipf slope (q=1) on plain human ticks (1 to 1k; 1k to 10M); right Sub-Regional Density in 2025 ranks ten horizontal bars with European thousands separators led by Bamako (10.785) and Dakar (9.314) down to Kaolack (243) on 0 to 12.000 ticks.",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:25:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Colonial Horn of Africa and Anglo-Egyptian Sudan (1880-1960) equal-area vector map depicts nine colonial territories (Anglo-Egyptian Sudan provinces, Imperial Ethiopia zones, Italian Eritrea, French/British Somaliland, Italian Somaliland) with crisp Nile and Red Sea contours, a three-column bottom legend, and seven unobstructed white-boxed callouts with clean diacritics (Būr Sūdān, Khartoum, Wad Madanī, Al-Ubayyiḍ, Asmara, Addis Ababa, Mogadishu).",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Colonial Horn trajectories present A. Regional & Urban Population climbing smoothly across 1M and 10M log ticks, B. Attested Settlement Count plateauing near 188 under clean headroom above 200, and C. Leading Urban Centres tracking Addis Ababa (540k), Khartoum (340k), Omdurman, Asmara and Mogadishu on 0 to 600k ticks with unobstructed top-left legends.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=230) plots observed settlements tightly along an OLS regression (q=0,98, R^2=0,99) matching the Zipf reference (q=1) on plain human log ticks (1 to 100; 1k to 1M); right Sub-Regional Density in 1960 displays nine color-matched bars with European decimals from Imperial Ethiopia Oromo (14,3) and Northern Highlands (13,5) down to French and British Somaliland (0,96) on 0 to 16 ticks.",
+      "approved": true
+    }
+  ]
+}

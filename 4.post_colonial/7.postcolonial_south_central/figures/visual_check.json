@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:26:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Post-Colonial South-Central Africa and Mozambique (1964-2026) projected vector map renders four sovereign states (Mozambique, Zambia, Zimbabwe, Malawi) with crisp internal sub-admin divisions and Zambezi-Lake Malawi hydrography, an unobstructed three-column bottom legend, and seven clearly separated white-boxed callouts (Lubumbashi, Lusaka, Lilongwe, Blantyre, Nampula, Harare, Maputo) cleanly within panel bounds.",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Post-Colonial South-Central trends present A. Regional & Urban Population ascending smoothly across 10M and 100M log ticks, B. Attested Settlement Count peaking near 720 on 0 to 800 ticks with clean headroom, and C. Leading Urban Centres tracking Lubumbashi (3,9M), Lusaka (3,2M), Maputo (3M), Harare (2,9M) and Lilongwe (1,4M) using European-decimal ticks (0 to 4,5M) under a clear top-left legend.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=766) tracks observed settlements tightly along an OLS regression fit (q=0,98, R^2=0,99) matching the Zipf slope (q=1) on plain human log ticks (1 to 1k; 1k to 1M); right Sub-Regional Density in 2025 displays ten horizontal bars with European thousands separators led by Harare (2.010), Bulawayo (909) and Southern Region Malawi (283) down to Mashonaland East (68) on 0 to 2.400 ticks.",
+      "approved": true
+    }
+  ]
+}

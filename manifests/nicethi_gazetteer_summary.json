@@ -1,0 +1,398 @@
+{
+  "chapters": [
+    {
+      "chapter_key": "prehistoric_ssa",
+      "domain": [
+        -10000,
+        -1000
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.689,
+      "marginal_gain_pct": 1.9,
+      "observations": 3898,
+      "post_1995_only_ratio": null,
+      "settlements_count": 1446,
+      "subregions_covered": "16/16",
+      "top1_peak_share": 0.0083,
+      "top3_peak_share": 0.0221,
+      "unique_peak_ratio": 0.4142
+    },
+    {
+      "chapter_key": "ancient_mediaeval_nubia",
+      "domain": [
+        -2500,
+        1821
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.535,
+      "marginal_gain_pct": 1.9,
+      "observations": 5725,
+      "post_1995_only_ratio": null,
+      "settlements_count": 1169,
+      "subregions_covered": "8/8",
+      "top1_peak_share": 0.0137,
+      "top3_peak_share": 0.0205,
+      "unique_peak_ratio": 0.7742
+    },
+    {
+      "chapter_key": "ancient_horn_africa",
+      "domain": [
+        -1000,
+        1885
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.593,
+      "marginal_gain_pct": 1.9,
+      "observations": 6169,
+      "post_1995_only_ratio": null,
+      "settlements_count": 1320,
+      "subregions_covered": "9/9",
+      "top1_peak_share": 0.0053,
+      "top3_peak_share": 0.0136,
+      "unique_peak_ratio": 0.7606
+    },
+    {
+      "chapter_key": "early_west_africa_sahel",
+      "domain": [
+        -1000,
+        1500
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.697,
+      "marginal_gain_pct": 1.9,
+      "observations": 9179,
+      "post_1995_only_ratio": null,
+      "settlements_count": 3261,
+      "subregions_covered": "11/11",
+      "top1_peak_share": 0.0028,
+      "top3_peak_share": 0.008,
+      "unique_peak_ratio": 0.571
+    },
+    {
+      "chapter_key": "bantu_expansion_africa",
+      "domain": [
+        -1000,
+        1500
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.577,
+      "marginal_gain_pct": 1.9,
+      "observations": 11803,
+      "post_1995_only_ratio": null,
+      "settlements_count": 3185,
+      "subregions_covered": "12/12",
+      "top1_peak_share": 0.0028,
+      "top3_peak_share": 0.0082,
+      "unique_peak_ratio": 0.5071
+    },
+    {
+      "chapter_key": "atlantic_west_equatoria",
+      "domain": [
+        1500,
+        1885
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.586,
+      "marginal_gain_pct": 1.9,
+      "observations": 10646,
+      "post_1995_only_ratio": null,
+      "settlements_count": 3424,
+      "subregions_covered": "12/12",
+      "top1_peak_share": 0.0032,
+      "top3_peak_share": 0.0093,
+      "unique_peak_ratio": 0.6066
+    },
+    {
+      "chapter_key": "early_modern_sahel_sudan",
+      "domain": [
+        1500,
+        1898
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.6,
+      "marginal_gain_pct": 1.9,
+      "observations": 12348,
+      "post_1995_only_ratio": null,
+      "settlements_count": 4038,
+      "subregions_covered": "10/10",
+      "top1_peak_share": 0.0045,
+      "top3_peak_share": 0.0094,
+      "unique_peak_ratio": 0.5168
+    },
+    {
+      "chapter_key": "early_modern_east_africa",
+      "domain": [
+        1500,
+        1885
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.504,
+      "marginal_gain_pct": 1.9,
+      "observations": 5591,
+      "post_1995_only_ratio": null,
+      "settlements_count": 1783,
+      "subregions_covered": "9/9",
+      "top1_peak_share": 0.0039,
+      "top3_peak_share": 0.0095,
+      "unique_peak_ratio": 0.6994
+    },
+    {
+      "chapter_key": "precolonial_south_africa",
+      "domain": [
+        1500,
+        1902
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.598,
+      "marginal_gain_pct": 1.9,
+      "observations": 4465,
+      "post_1995_only_ratio": null,
+      "settlements_count": 1567,
+      "subregions_covered": "10/10",
+      "top1_peak_share": 0.0038,
+      "top3_peak_share": 0.0102,
+      "unique_peak_ratio": 0.7639
+    },
+    {
+      "chapter_key": "early_african_islands",
+      "domain": [
+        -500,
+        1895
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.441,
+      "marginal_gain_pct": 1.9,
+      "observations": 1909,
+      "post_1995_only_ratio": null,
+      "settlements_count": 492,
+      "subregions_covered": "10/10",
+      "top1_peak_share": 0.0061,
+      "top3_peak_share": 0.0183,
+      "unique_peak_ratio": 0.8923
+    },
+    {
+      "chapter_key": "colonial_west_sahel",
+      "domain": [
+        1880,
+        1975
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.639,
+      "marginal_gain_pct": 1.6,
+      "observations": 22108,
+      "post_1995_only_ratio": 0,
+      "settlements_count": 4123,
+      "subregions_covered": "14/14",
+      "top1_peak_share": 0.0049,
+      "top3_peak_share": 0.0104,
+      "unique_peak_ratio": 0.732
+    },
+    {
+      "chapter_key": "colonial_equatoria_congo",
+      "domain": [
+        1880,
+        1975
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.6,
+      "marginal_gain_pct": 1.9,
+      "observations": 10655,
+      "post_1995_only_ratio": 0,
+      "settlements_count": 2178,
+      "subregions_covered": "12/12",
+      "top1_peak_share": 0.0028,
+      "top3_peak_share": 0.0073,
+      "unique_peak_ratio": 0.8361
+    },
+    {
+      "chapter_key": "colonial_horn_sudan",
+      "domain": [
+        1880,
+        1960
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.581,
+      "marginal_gain_pct": 1.9,
+      "observations": 7004,
+      "post_1995_only_ratio": 0,
+      "settlements_count": 1452,
+      "subregions_covered": "9/9",
+      "top1_peak_share": 0.0021,
+      "top3_peak_share": 0.0062,
+      "unique_peak_ratio": 0.8788
+    },
+    {
+      "chapter_key": "colonial_east_africa",
+      "domain": [
+        1880,
+        1963
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.548,
+      "marginal_gain_pct": 1.9,
+      "observations": 8625,
+      "post_1995_only_ratio": 0,
+      "settlements_count": 1869,
+      "subregions_covered": "8/8",
+      "top1_peak_share": 0.0021,
+      "top3_peak_share": 0.0064,
+      "unique_peak_ratio": 0.8379
+    },
+    {
+      "chapter_key": "colonial_south_central",
+      "domain": [
+        1890,
+        1980
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.392,
+      "marginal_gain_pct": 0.43,
+      "observations": 4452,
+      "post_1995_only_ratio": 0,
+      "settlements_count": 922,
+      "subregions_covered": "8/8",
+      "top1_peak_share": 0.0033,
+      "top3_peak_share": 0.0098,
+      "unique_peak_ratio": 0.9078
+    },
+    {
+      "chapter_key": "modern_southern_africa",
+      "domain": [
+        1902,
+        2026
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.979,
+      "marginal_gain_pct": 1.7,
+      "observations": 11016,
+      "post_1995_only_ratio": 0.2876,
+      "settlements_count": 1763,
+      "subregions_covered": "46/46",
+      "top1_peak_share": 0.0017,
+      "top3_peak_share": 0.0045,
+      "unique_peak_ratio": 0.9609
+    },
+    {
+      "chapter_key": "modern_african_islands",
+      "domain": [
+        1890,
+        2026
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.862,
+      "marginal_gain_pct": 0,
+      "observations": 3977,
+      "post_1995_only_ratio": 0.0629,
+      "settlements_count": 556,
+      "subregions_covered": "35/35",
+      "top1_peak_share": 0.0036,
+      "top3_peak_share": 0.0108,
+      "unique_peak_ratio": 0.9802
+    },
+    {
+      "chapter_key": "postcolonial_sahel",
+      "domain": [
+        1960,
+        2026
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.979,
+      "marginal_gain_pct": 0,
+      "observations": 10514,
+      "post_1995_only_ratio": 0.6162,
+      "settlements_count": 3114,
+      "subregions_covered": "84/84",
+      "top1_peak_share": 0.0022,
+      "top3_peak_share": 0.0064,
+      "unique_peak_ratio": 0.7572
+    },
+    {
+      "chapter_key": "postcolonial_west_africa",
+      "domain": [
+        1957,
+        2026
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.702,
+      "marginal_gain_pct": 0,
+      "observations": 17184,
+      "post_1995_only_ratio": 0.4871,
+      "settlements_count": 4221,
+      "subregions_covered": "120/120",
+      "top1_peak_share": 0.0012,
+      "top3_peak_share": 0.0031,
+      "unique_peak_ratio": 0.9123
+    },
+    {
+      "chapter_key": "postcolonial_congo_angola",
+      "domain": [
+        1960,
+        2026
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.554,
+      "marginal_gain_pct": 0,
+      "observations": 8069,
+      "post_1995_only_ratio": 0.2651,
+      "settlements_count": 1592,
+      "subregions_covered": "95/95",
+      "top1_peak_share": 0.0019,
+      "top3_peak_share": 0.0057,
+      "unique_peak_ratio": 0.9466
+    },
+    {
+      "chapter_key": "postcolonial_horn_sudan",
+      "domain": [
+        1956,
+        2026
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.47,
+      "marginal_gain_pct": 0,
+      "observations": 6438,
+      "post_1995_only_ratio": 0.2727,
+      "settlements_count": 1221,
+      "subregions_covered": "71/71",
+      "top1_peak_share": 0.0033,
+      "top3_peak_share": 0.0082,
+      "unique_peak_ratio": 0.9681
+    },
+    {
+      "chapter_key": "postcolonial_east_africa",
+      "domain": [
+        1961,
+        2026
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.531,
+      "marginal_gain_pct": 0,
+      "observations": 7163,
+      "post_1995_only_ratio": 0.3622,
+      "settlements_count": 1880,
+      "subregions_covered": "100/100",
+      "top1_peak_share": 0.0016,
+      "top3_peak_share": 0.0048,
+      "unique_peak_ratio": 0.9718
+    },
+    {
+      "chapter_key": "postcolonial_south_central",
+      "domain": [
+        1964,
+        2026
+      ],
+      "empty_subregions": [],
+      "iqr_log10": 0.488,
+      "marginal_gain_pct": 0,
+      "observations": 3685,
+      "post_1995_only_ratio": 0.3449,
+      "settlements_count": 838,
+      "subregions_covered": "33/33",
+      "top1_peak_share": 0.0036,
+      "top3_peak_share": 0.0095,
+      "unique_peak_ratio": 0.9809
+    }
+  ],
+  "generated_utc": "2026-11-24T22:02:57.626Z",
+  "master_settlements_total": 20959,
+  "project": "NICETHI"
+}

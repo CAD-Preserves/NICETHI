@@ -1,0 +1,31 @@
+{
+  "domain": "sites_nicethi_africa",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T10:14:11Z",
+  "inspected_sheets": [
+    {
+      "file": "06_velkscala_nicethi_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected directly via read_file across all six Lambert Azimuthal Equal-Area panels (2000BC, 0AD, 900AD, 1400AD, 1900AD and 2020AD) with shared 0,01 to 1k logarithmic colorbar. Confirms crisp fluvial and highland corridors along the Nubian Nile, Inland Niger Delta, Senegal, Lake Chad, Ethiopian Highlands, East African Great Lakes, Swahili coast, Zambezi-Zimbabwe plateau, Southern African Highveld/Cape and Madagascar Central Highlands, intact WIO and Atlantic micro-islands, seamless northern HANDBOOK frontier transition across the Sahel-Sahara ecotone without box cuts or ISO3 border cliffs, and sharp 2020AD DEGURBA urban-rural detail with zero clipped labels."
+    },
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected directly via read_file across all four 300 DPI panels for NICETHI mid-period audit. Panel A displays 6.814 HydroBASINS catchments (6.431 domestic plus cross-frontier buffer) overlaid on Natural Earth rivers and coastlines. Panel B (06_late_antique_nubia_ghana_swahili.png) and Panel C (popc_1000.png) preserve bright tropical highland cores (Ethiopia, Rwanda-Burundi/Kivu, Kenya Rift, Jos/Adamawa, Madagascar) and crisp perennial fluvial corridors (Niger, Senegal, Nile, Chari-Logone, Congo/Ubangi, Zambezi) with clean hyper-arid Sahara/Namib/Danakil pruning, zero circular Voronoi blobs and zero ISO3 border cliffs. Panel D confirms fine 5-arcminute local gradient sharpness across interior river valleys and highlands."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected directly via read_file across all four 300 DPI panels for NICETHI late-period benchmark audit. Panel A renders 6.814 catchments spanning Sub-Saharan Africa, Madagascar and WIO/Atlantic islands. Panel B (09_early_modern_atlantic_sahel_swahili.png) and Panel C (popc_900.png) sharply resolve West African forest-savanna and Sahelian state belts, Nubian-Ethiopian highlands, Great Lakes, Swahili coast, Zambezi-Zimbabwe plateau, Southern African Highveld/Cape and central Madagascar without isotropic smoothing, dry desert wadi worms or urban backprojection. Panel D (Gradient |nabla log10(D)|) verifies high interior fluvial and topographic sharpness (min_hp15_mean=0,2337, min_dx_mean=0,1641, max_anisotropy=1,2258) with zero straight administrative cliff walls."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:24:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Prehistoric Sub-Saharan Africa (10000BC-1000BC) Lambert Azimuthal vector map renders sixteen pastel hydro-ecological catchment polygons with zero modern 2025 borders, a framed Cabo Verde archipelago inset bottom-left, three clean white-boxed site callouts (Dakhlet el Atrous, Kerma, Mahal Teglinos S...), and an unobstructed four-column sixteen-entry bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel demographic trends plot displays A. Regional & Urban Population (10000BC-1000BC) climbing cleanly on 1k to 1M log ticks, B. Attested Settlement Count rising from 0 to a peak near 126 under 155 headroom, and C. Leading Urban Centres (3000BC-1200BC) tracking Kerma (peaking near 14,7k), Dakhlet el Atrous, Buhen Settlement, Sai Island Settlement and Amara West on 0 to 16k ticks with clear top-left legends.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=197) plots observed prehistoric sites against an OLS regression fit (q=1,03, R^2=0,98) and Zipf reference (q=1) on plain human log ticks (1 to 100; 100 to 10k); right Sub-Regional Density in 1000BC ranks ten color-matched horizontal bars with European decimal labels from Nubian Nile, Atbara and Sudan (0,28) down to Mega-Lake Chad and Chari (0,07) on 0 to 0,3 ticks.",
+      "approved": true
+    }
+  ]
+}

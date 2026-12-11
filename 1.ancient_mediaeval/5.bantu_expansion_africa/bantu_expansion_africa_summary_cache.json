@@ -1,0 +1,2896 @@
+{
+  "index": 5,
+  "stem": "bantu_expansion_africa",
+  "key": "bantu_expansion_africa",
+  "title": "The Bantu Expansion Across Sub-Saharan Africa",
+  "subtitle": "Iron-Age Dispersals, Forest Clearings and Great Lakes Polities (-1000 to 1500)",
+  "domain": [
+    -1000,
+    1500
+  ],
+  "regime": 2,
+  "is_admin1": false,
+  "group": "1.ancient_mediaeval",
+  "folder": "1.ancient_mediaeval/5.bantu_expansion_africa",
+  "folder_name": "5.bantu_expansion_africa",
+  "total_area_km2": 12153712.9,
+  "total_pixels": 146645,
+  "subregion_count": 12,
+  "benchmark_years": [
+    -1000,
+    0,
+    100,
+    300,
+    400,
+    500,
+    600,
+    800,
+    900,
+    1000,
+    1100,
+    1300,
+    1400,
+    1500
+  ],
+  "headline_series": {
+    "-1000": 741146.4,
+    "0": 3038995.7,
+    "100": 2601413.3,
+    "300": 3247918.1,
+    "400": 3984059.0,
+    "500": 4658593.6,
+    "600": 5103224.0,
+    "800": 6475369.5,
+    "900": 6913746.9,
+    "1000": 8390148.7,
+    "1100": 9754023.1,
+    "1300": 13596068.0,
+    "1400": 15240307.8,
+    "1500": 16658024.9
+  },
+  "end_epoch_year": 1500,
+  "end_epoch_population": 16658024.9,
+  "end_epoch_density_km2": 1.371,
+  "subregions": [
+    {
+      "id": "khoisan_kalahari_cape_namib",
+      "name": "Khoekhoe and San Cape, Namib and Kalahari",
+      "rgb": [
+        148,
+        80,
+        80
+      ],
+      "source": "Nunn-Murdock 1959 (Bushmen/Khoi) + HydroBASINS L6",
+      "era": "-1000..1500",
+      "description": "Khoekhoe pastoralist and San foraging territories of SW Africa and Cape.",
+      "pixel_count": 19998,
+      "area_km2": 1562864.6,
+      "start_pop": 19000.0,
+      "end_pop": 216846.8,
+      "end_density_km2": 0.139,
+      "population": {
+        "-1000": 19000.0,
+        "0": 86682.8,
+        "100": 70369.4,
+        "300": 75955.7,
+        "400": 85479.3,
+        "500": 92793.4,
+        "600": 93528.4,
+        "800": 102093.6,
+        "900": 107385.9,
+        "1000": 125499.0,
+        "1100": 138145.9,
+        "1300": 178007.0,
+        "1400": 193649.6,
+        "1500": 216846.8
+      }
+    },
+    {
+      "id": "swahili_kilwa_coast",
+      "name": "Swahili City-States (Lamu, Mombasa, Zanzibar, Kilwa)",
+      "rgb": [
+        58,
+        84,
+        148
+      ],
+      "source": "Nunn-Murdock 1959 (Swahili/Rufiji) + HydroBASINS",
+      "era": "700..1500",
+      "description": "Indian Ocean Swahili mercantile littoral from Lamu, Malindi, Mombasa and Zanzibar to Kilwa.",
+      "pixel_count": 16797,
+      "area_km2": 1429988.4,
+      "start_pop": 91918.0,
+      "end_pop": 1556265.1,
+      "end_density_km2": 1.088,
+      "population": {
+        "-1000": 91918.0,
+        "0": 370830.5,
+        "100": 306598.7,
+        "300": 354018.1,
+        "400": 415049.6,
+        "500": 462337.0,
+        "600": 482370.1,
+        "800": 558711.8,
+        "900": 584849.4,
+        "1000": 702967.6,
+        "1100": 892077.3,
+        "1300": 1368201.9,
+        "1400": 1558865.8,
+        "1500": 1556265.1
+      }
+    },
+    {
+      "id": "upemba_katanga_luba_lunda",
+      "name": "Upemba Depression, Katanga and Proto-Luba",
+      "rgb": [
+        101,
+        148,
+        35
+      ],
+      "source": "Nunn-Murdock 1959 (Lunda/Luba) + HydroBASINS L6",
+      "era": "500..1500",
+      "description": "Kisalian-Kabambian Upemba copper-working chiefdoms and proto-Luba-Lunda.",
+      "pixel_count": 15566,
+      "area_km2": 1314831.1,
+      "start_pop": 45800.9,
+      "end_pop": 1563695.5,
+      "end_density_km2": 1.189,
+      "population": {
+        "-1000": 45800.9,
+        "0": 161674.0,
+        "100": 147614.1,
+        "300": 215674.2,
+        "400": 281956.6,
+        "500": 356745.0,
+        "600": 418479.4,
+        "800": 593902.1,
+        "900": 632855.9,
+        "1000": 765272.4,
+        "1100": 885633.7,
+        "1300": 1210486.2,
+        "1400": 1381279.6,
+        "1500": 1563695.5
+      }
+    },
+    {
+      "id": "great_zimbabwe_mapungubwe",
+      "name": "Mapungubwe, Great Zimbabwe and Mutapa",
+      "rgb": [
+        186,
+        101,
+        175
+      ],
+      "source": "OHM Mapungubwe/Great Zimbabwe/Mutapa + WorldMap",
+      "era": "1000..1500",
+      "description": "Limpopo-Zimbabwe gold-trading states of Mapungubwe, Great Zimbabwe and early Mutapa.",
+      "pixel_count": 14089,
+      "area_km2": 1138764.4,
+      "start_pop": 38273.2,
+      "end_pop": 828533.1,
+      "end_density_km2": 0.728,
+      "population": {
+        "-1000": 38273.2,
+        "0": 163310.5,
+        "100": 134062.5,
+        "300": 154572.6,
+        "400": 203032.3,
+        "500": 206031.1,
+        "600": 219638.8,
+        "800": 240970.2,
+        "900": 269610.9,
+        "1000": 345868.5,
+        "1100": 402626.4,
+        "1300": 571114.0,
+        "1400": 625411.4,
+        "1500": 828533.1
+      }
+    },
+    {
+      "id": "central_congo_mongo_ubangi",
+      "name": "Inner Congo Basin, Mongo and Ubangi-Uele",
+      "rgb": [
+        73,
+        186,
+        167
+      ],
+      "source": "Nunn-Murdock 1959 (Mongo/Babwa) + HydroBASINS L6",
+      "era": "-500..1500",
+      "description": "Inner Congo basin Bantu and northern Ubangi-Uele farming frontiers.",
+      "pixel_count": 14086,
+      "area_km2": 1207559.1,
+      "start_pop": 96025.2,
+      "end_pop": 2150716.8,
+      "end_density_km2": 1.781,
+      "population": {
+        "-1000": 96025.2,
+        "0": 357756.3,
+        "100": 313627.2,
+        "300": 421986.7,
+        "400": 530009.9,
+        "500": 645537.8,
+        "600": 724649.6,
+        "800": 947765.6,
+        "900": 984396.4,
+        "1000": 1166950.1,
+        "1100": 1324488.1,
+        "1300": 1768036.8,
+        "1400": 1955120.1,
+        "1500": 2150716.8
+      }
+    },
+    {
+      "id": "kongo_lower_congo_angola",
+      "name": "Lower Congo, Kingdom of Kongo and Angola",
+      "rgb": [
+        186,
+        121,
+        45
+      ],
+      "source": "OHM Kongo/Mpemba/Nsundi + Harvard WorldMap Kongo",
+      "era": "500..1500",
+      "description": "Early Western Stream Bantu, Kingdom of Kongo and northern Angolan polities.",
+      "pixel_count": 13936,
+      "area_km2": 1176221.7,
+      "start_pop": 50794.0,
+      "end_pop": 2073368.6,
+      "end_density_km2": 1.763,
+      "population": {
+        "-1000": 50794.0,
+        "0": 207930.2,
+        "100": 189150.4,
+        "300": 267896.2,
+        "400": 345756.0,
+        "500": 441480.6,
+        "600": 511984.5,
+        "800": 714752.6,
+        "900": 810232.1,
+        "1000": 1016555.4,
+        "1100": 1157859.2,
+        "1300": 1563783.0,
+        "1400": 1775511.8,
+        "1500": 2073368.6
+      }
+    },
+    {
+      "id": "southeastern_nguni_sotho",
+      "name": "Highveld Sotho-Tswana and Nguni Iron Age",
+      "rgb": [
+        147,
+        121,
+        224
+      ],
+      "source": "Nunn-Murdock 1959 (Nguni/Sotho) + HydroBASINS L6",
+      "era": "300..1500",
+      "description": "Early and Late Iron Age Bantu agro-pastoralism of the Highveld and Natal.",
+      "pixel_count": 12358,
+      "area_km2": 932049.6,
+      "start_pop": 33164.0,
+      "end_pop": 507645.0,
+      "end_density_km2": 0.545,
+      "population": {
+        "-1000": 33164.0,
+        "0": 157483.8,
+        "100": 131846.2,
+        "300": 143782.5,
+        "400": 164725.4,
+        "500": 173717.2,
+        "600": 175421.4,
+        "800": 193058.0,
+        "900": 205058.8,
+        "1000": 244005.2,
+        "1100": 289816.2,
+        "1300": 408912.7,
+        "1400": 452575.8,
+        "1500": 507645.0
+      }
+    },
+    {
+      "id": "great_lakes_urewe_kitara",
+      "name": "Great Lakes Urewe Core (Kitara, Rwanda)",
+      "rgb": [
+        93,
+        224,
+        88
+      ],
+      "source": "OHM Rwanda + Nunn-Murdock 1959 + HydroBASINS L6",
+      "era": "-500..1500",
+      "description": "Urewe iron-working core of Lakes Victoria, Kivu and Tanganyika.",
+      "pixel_count": 10972,
+      "area_km2": 940399.2,
+      "start_pop": 151391.0,
+      "end_pop": 3213575.5,
+      "end_density_km2": 3.417,
+      "population": {
+        "-1000": 151391.0,
+        "0": 625843.7,
+        "100": 535379.0,
+        "300": 656901.1,
+        "400": 797031.1,
+        "500": 929988.4,
+        "600": 1016963.0,
+        "800": 1315874.8,
+        "900": 1387242.6,
+        "1000": 1664753.5,
+        "1100": 1938524.6,
+        "1300": 2676595.0,
+        "1400": 2996158.5,
+        "1500": 3213575.5
+      }
+    },
+    {
+      "id": "zambezi_maravi_ingombe",
+      "name": "Zambezi Corridor, Maravi and Ingombe Ilede",
+      "rgb": [
+        224,
+        54,
+        111
+      ],
+      "source": "Nunn-Murdock 1959 (Maravi/Bemba/Yao) + HydroBASINS",
+      "era": "400..1500",
+      "description": "Middle Zambezi trade entrepots, Lake Malawi Maravi and Mozambique interior.",
+      "pixel_count": 8755,
+      "area_km2": 730000.7,
+      "start_pop": 29804.2,
+      "end_pop": 653130.3,
+      "end_density_km2": 0.895,
+      "population": {
+        "-1000": 29804.2,
+        "0": 112049.8,
+        "100": 93453.7,
+        "300": 108850.8,
+        "400": 127615.3,
+        "500": 141056.2,
+        "600": 146366.4,
+        "800": 168508.0,
+        "900": 194750.0,
+        "1000": 251322.6,
+        "1100": 326691.3,
+        "1300": 508084.1,
+        "1400": 579963.3,
+        "1500": 653130.3
+      }
+    },
+    {
+      "id": "western_equatorial_forest",
+      "name": "Western Equatorial Rainforest (Ogooue-Sangha)",
+      "rgb": [
+        80,
+        122,
+        148
+      ],
+      "source": "Nunn-Murdock 1959 (Fang-Dzem) + HydroBASINS L6",
+      "era": "-1000..1500",
+      "description": "Ogooue, Sangha and western Congo riverine expansion corridors.",
+      "pixel_count": 7270,
+      "area_km2": 623866.2,
+      "start_pop": 34172.2,
+      "end_pop": 497465.7,
+      "end_density_km2": 0.797,
+      "population": {
+        "-1000": 34172.2,
+        "0": 148585.3,
+        "100": 123582.4,
+        "300": 144218.8,
+        "400": 167348.5,
+        "500": 187972.4,
+        "600": 194193.8,
+        "800": 215319.5,
+        "900": 224536.7,
+        "1000": 267545.9,
+        "1100": 298739.6,
+        "1300": 412253.2,
+        "1400": 451196.3,
+        "1500": 497465.7
+      }
+    },
+    {
+      "id": "east_african_rift_savanna",
+      "name": "East African Rift Pastoralists and Savanna",
+      "rgb": [
+        140,
+        148,
+        58
+      ],
+      "source": "Nunn-Murdock 1959 (Kenya/Nyamwezi) + HydroBASINS",
+      "era": "-1000..1500",
+      "description": "Cushitic, Nilotic and Eastern Bantu pastoral-agricultural mosaic.",
+      "pixel_count": 6880,
+      "area_km2": 589238.4,
+      "start_pop": 49291.8,
+      "end_pop": 1115291.5,
+      "end_density_km2": 1.893,
+      "population": {
+        "-1000": 49291.8,
+        "0": 194304.7,
+        "100": 168797.9,
+        "300": 213245.4,
+        "400": 262556.6,
+        "500": 304654.1,
+        "600": 331643.6,
+        "800": 413592.5,
+        "900": 436222.1,
+        "1000": 539332.4,
+        "1100": 689830.2,
+        "1300": 1059665.6,
+        "1400": 1214971.5,
+        "1500": 1115291.5
+      }
+    },
+    {
+      "id": "cameroon_bantu_homeland",
+      "name": "Cameroon Grassfields Bantu Homeland",
+      "rgb": [
+        124,
+        35,
+        148
+      ],
+      "source": "Nunn-Murdock 1959 (Cameroon) + HydroBASINS L6",
+      "era": "-1000..1500",
+      "description": "Cross-Sanaga-Grassfields proto-Bantu dispersal hearth.",
+      "pixel_count": 5938,
+      "area_km2": 507929.5,
+      "start_pop": 101511.9,
+      "end_pop": 2281491.0,
+      "end_density_km2": 4.492,
+      "population": {
+        "-1000": 101511.9,
+        "0": 452544.1,
+        "100": 386931.8,
+        "300": 490816.0,
+        "400": 603498.4,
+        "500": 716280.4,
+        "600": 787985.0,
+        "800": 1010820.8,
+        "900": 1076606.1,
+        "1000": 1300076.1,
+        "1100": 1409590.6,
+        "1300": 1870928.5,
+        "1400": 2055604.1,
+        "1500": 2281491.0
+      }
+    }
+  ],
+  "top_subregions": [
+    {
+      "id": "great_lakes_urewe_kitara",
+      "name": "Great Lakes Urewe Core (Kitara, Rwanda)",
+      "rgb": [
+        93,
+        224,
+        88
+      ],
+      "source": "OHM Rwanda + Nunn-Murdock 1959 + HydroBASINS L6",
+      "era": "-500..1500",
+      "description": "Urewe iron-working core of Lakes Victoria, Kivu and Tanganyika.",
+      "pixel_count": 10972,
+      "area_km2": 940399.2,
+      "start_pop": 151391.0,
+      "end_pop": 3213575.5,
+      "end_density_km2": 3.417,
+      "population": {
+        "-1000": 151391.0,
+        "0": 625843.7,
+        "100": 535379.0,
+        "300": 656901.1,
+        "400": 797031.1,
+        "500": 929988.4,
+        "600": 1016963.0,
+        "800": 1315874.8,
+        "900": 1387242.6,
+        "1000": 1664753.5,
+        "1100": 1938524.6,
+        "1300": 2676595.0,
+        "1400": 2996158.5,
+        "1500": 3213575.5
+      }
+    },
+    {
+      "id": "cameroon_bantu_homeland",
+      "name": "Cameroon Grassfields Bantu Homeland",
+      "rgb": [
+        124,
+        35,
+        148
+      ],
+      "source": "Nunn-Murdock 1959 (Cameroon) + HydroBASINS L6",
+      "era": "-1000..1500",
+      "description": "Cross-Sanaga-Grassfields proto-Bantu dispersal hearth.",
+      "pixel_count": 5938,
+      "area_km2": 507929.5,
+      "start_pop": 101511.9,
+      "end_pop": 2281491.0,
+      "end_density_km2": 4.492,
+      "population": {
+        "-1000": 101511.9,
+        "0": 452544.1,
+        "100": 386931.8,
+        "300": 490816.0,
+        "400": 603498.4,
+        "500": 716280.4,
+        "600": 787985.0,
+        "800": 1010820.8,
+        "900": 1076606.1,
+        "1000": 1300076.1,
+        "1100": 1409590.6,
+        "1300": 1870928.5,
+        "1400": 2055604.1,
+        "1500": 2281491.0
+      }
+    },
+    {
+      "id": "central_congo_mongo_ubangi",
+      "name": "Inner Congo Basin, Mongo and Ubangi-Uele",
+      "rgb": [
+        73,
+        186,
+        167
+      ],
+      "source": "Nunn-Murdock 1959 (Mongo/Babwa) + HydroBASINS L6",
+      "era": "-500..1500",
+      "description": "Inner Congo basin Bantu and northern Ubangi-Uele farming frontiers.",
+      "pixel_count": 14086,
+      "area_km2": 1207559.1,
+      "start_pop": 96025.2,
+      "end_pop": 2150716.8,
+      "end_density_km2": 1.781,
+      "population": {
+        "-1000": 96025.2,
+        "0": 357756.3,
+        "100": 313627.2,
+        "300": 421986.7,
+        "400": 530009.9,
+        "500": 645537.8,
+        "600": 724649.6,
+        "800": 947765.6,
+        "900": 984396.4,
+        "1000": 1166950.1,
+        "1100": 1324488.1,
+        "1300": 1768036.8,
+        "1400": 1955120.1,
+        "1500": 2150716.8
+      }
+    },
+    {
+      "id": "kongo_lower_congo_angola",
+      "name": "Lower Congo, Kingdom of Kongo and Angola",
+      "rgb": [
+        186,
+        121,
+        45
+      ],
+      "source": "OHM Kongo/Mpemba/Nsundi + Harvard WorldMap Kongo",
+      "era": "500..1500",
+      "description": "Early Western Stream Bantu, Kingdom of Kongo and northern Angolan polities.",
+      "pixel_count": 13936,
+      "area_km2": 1176221.7,
+      "start_pop": 50794.0,
+      "end_pop": 2073368.6,
+      "end_density_km2": 1.763,
+      "population": {
+        "-1000": 50794.0,
+        "0": 207930.2,
+        "100": 189150.4,
+        "300": 267896.2,
+        "400": 345756.0,
+        "500": 441480.6,
+        "600": 511984.5,
+        "800": 714752.6,
+        "900": 810232.1,
+        "1000": 1016555.4,
+        "1100": 1157859.2,
+        "1300": 1563783.0,
+        "1400": 1775511.8,
+        "1500": 2073368.6
+      }
+    },
+    {
+      "id": "upemba_katanga_luba_lunda",
+      "name": "Upemba Depression, Katanga and Proto-Luba",
+      "rgb": [
+        101,
+        148,
+        35
+      ],
+      "source": "Nunn-Murdock 1959 (Lunda/Luba) + HydroBASINS L6",
+      "era": "500..1500",
+      "description": "Kisalian-Kabambian Upemba copper-working chiefdoms and proto-Luba-Lunda.",
+      "pixel_count": 15566,
+      "area_km2": 1314831.1,
+      "start_pop": 45800.9,
+      "end_pop": 1563695.5,
+      "end_density_km2": 1.189,
+      "population": {
+        "-1000": 45800.9,
+        "0": 161674.0,
+        "100": 147614.1,
+        "300": 215674.2,
+        "400": 281956.6,
+        "500": 356745.0,
+        "600": 418479.4,
+        "800": 593902.1,
+        "900": 632855.9,
+        "1000": 765272.4,
+        "1100": 885633.7,
+        "1300": 1210486.2,
+        "1400": 1381279.6,
+        "1500": 1563695.5
+      }
+    },
+    {
+      "id": "swahili_kilwa_coast",
+      "name": "Swahili City-States (Lamu, Mombasa, Zanzibar, Kilwa)",
+      "rgb": [
+        58,
+        84,
+        148
+      ],
+      "source": "Nunn-Murdock 1959 (Swahili/Rufiji) + HydroBASINS",
+      "era": "700..1500",
+      "description": "Indian Ocean Swahili mercantile littoral from Lamu, Malindi, Mombasa and Zanzibar to Kilwa.",
+      "pixel_count": 16797,
+      "area_km2": 1429988.4,
+      "start_pop": 91918.0,
+      "end_pop": 1556265.1,
+      "end_density_km2": 1.088,
+      "population": {
+        "-1000": 91918.0,
+        "0": 370830.5,
+        "100": 306598.7,
+        "300": 354018.1,
+        "400": 415049.6,
+        "500": 462337.0,
+        "600": 482370.1,
+        "800": 558711.8,
+        "900": 584849.4,
+        "1000": 702967.6,
+        "1100": 892077.3,
+        "1300": 1368201.9,
+        "1400": 1558865.8,
+        "1500": 1556265.1
+      }
+    },
+    {
+      "id": "east_african_rift_savanna",
+      "name": "East African Rift Pastoralists and Savanna",
+      "rgb": [
+        140,
+        148,
+        58
+      ],
+      "source": "Nunn-Murdock 1959 (Kenya/Nyamwezi) + HydroBASINS",
+      "era": "-1000..1500",
+      "description": "Cushitic, Nilotic and Eastern Bantu pastoral-agricultural mosaic.",
+      "pixel_count": 6880,
+      "area_km2": 589238.4,
+      "start_pop": 49291.8,
+      "end_pop": 1115291.5,
+      "end_density_km2": 1.893,
+      "population": {
+        "-1000": 49291.8,
+        "0": 194304.7,
+        "100": 168797.9,
+        "300": 213245.4,
+        "400": 262556.6,
+        "500": 304654.1,
+        "600": 331643.6,
+        "800": 413592.5,
+        "900": 436222.1,
+        "1000": 539332.4,
+        "1100": 689830.2,
+        "1300": 1059665.6,
+        "1400": 1214971.5,
+        "1500": 1115291.5
+      }
+    },
+    {
+      "id": "great_zimbabwe_mapungubwe",
+      "name": "Mapungubwe, Great Zimbabwe and Mutapa",
+      "rgb": [
+        186,
+        101,
+        175
+      ],
+      "source": "OHM Mapungubwe/Great Zimbabwe/Mutapa + WorldMap",
+      "era": "1000..1500",
+      "description": "Limpopo-Zimbabwe gold-trading states of Mapungubwe, Great Zimbabwe and early Mutapa.",
+      "pixel_count": 14089,
+      "area_km2": 1138764.4,
+      "start_pop": 38273.2,
+      "end_pop": 828533.1,
+      "end_density_km2": 0.728,
+      "population": {
+        "-1000": 38273.2,
+        "0": 163310.5,
+        "100": 134062.5,
+        "300": 154572.6,
+        "400": 203032.3,
+        "500": 206031.1,
+        "600": 219638.8,
+        "800": 240970.2,
+        "900": 269610.9,
+        "1000": 345868.5,
+        "1100": 402626.4,
+        "1300": 571114.0,
+        "1400": 625411.4,
+        "1500": 828533.1
+      }
+    },
+    {
+      "id": "zambezi_maravi_ingombe",
+      "name": "Zambezi Corridor, Maravi and Ingombe Ilede",
+      "rgb": [
+        224,
+        54,
+        111
+      ],
+      "source": "Nunn-Murdock 1959 (Maravi/Bemba/Yao) + HydroBASINS",
+      "era": "400..1500",
+      "description": "Middle Zambezi trade entrepots, Lake Malawi Maravi and Mozambique interior.",
+      "pixel_count": 8755,
+      "area_km2": 730000.7,
+      "start_pop": 29804.2,
+      "end_pop": 653130.3,
+      "end_density_km2": 0.895,
+      "population": {
+        "-1000": 29804.2,
+        "0": 112049.8,
+        "100": 93453.7,
+        "300": 108850.8,
+        "400": 127615.3,
+        "500": 141056.2,
+        "600": 146366.4,
+        "800": 168508.0,
+        "900": 194750.0,
+        "1000": 251322.6,
+        "1100": 326691.3,
+        "1300": 508084.1,
+        "1400": 579963.3,
+        "1500": 653130.3
+      }
+    },
+    {
+      "id": "southeastern_nguni_sotho",
+      "name": "Highveld Sotho-Tswana and Nguni Iron Age",
+      "rgb": [
+        147,
+        121,
+        224
+      ],
+      "source": "Nunn-Murdock 1959 (Nguni/Sotho) + HydroBASINS L6",
+      "era": "300..1500",
+      "description": "Early and Late Iron Age Bantu agro-pastoralism of the Highveld and Natal.",
+      "pixel_count": 12358,
+      "area_km2": 932049.6,
+      "start_pop": 33164.0,
+      "end_pop": 507645.0,
+      "end_density_km2": 0.545,
+      "population": {
+        "-1000": 33164.0,
+        "0": 157483.8,
+        "100": 131846.2,
+        "300": 143782.5,
+        "400": 164725.4,
+        "500": 173717.2,
+        "600": 175421.4,
+        "800": 193058.0,
+        "900": 205058.8,
+        "1000": 244005.2,
+        "1100": 289816.2,
+        "1300": 408912.7,
+        "1400": 452575.8,
+        "1500": 507645.0
+      }
+    },
+    {
+      "id": "western_equatorial_forest",
+      "name": "Western Equatorial Rainforest (Ogooue-Sangha)",
+      "rgb": [
+        80,
+        122,
+        148
+      ],
+      "source": "Nunn-Murdock 1959 (Fang-Dzem) + HydroBASINS L6",
+      "era": "-1000..1500",
+      "description": "Ogooue, Sangha and western Congo riverine expansion corridors.",
+      "pixel_count": 7270,
+      "area_km2": 623866.2,
+      "start_pop": 34172.2,
+      "end_pop": 497465.7,
+      "end_density_km2": 0.797,
+      "population": {
+        "-1000": 34172.2,
+        "0": 148585.3,
+        "100": 123582.4,
+        "300": 144218.8,
+        "400": 167348.5,
+        "500": 187972.4,
+        "600": 194193.8,
+        "800": 215319.5,
+        "900": 224536.7,
+        "1000": 267545.9,
+        "1100": 298739.6,
+        "1300": 412253.2,
+        "1400": 451196.3,
+        "1500": 497465.7
+      }
+    },
+    {
+      "id": "khoisan_kalahari_cape_namib",
+      "name": "Khoekhoe and San Cape, Namib and Kalahari",
+      "rgb": [
+        148,
+        80,
+        80
+      ],
+      "source": "Nunn-Murdock 1959 (Bushmen/Khoi) + HydroBASINS L6",
+      "era": "-1000..1500",
+      "description": "Khoekhoe pastoralist and San foraging territories of SW Africa and Cape.",
+      "pixel_count": 19998,
+      "area_km2": 1562864.6,
+      "start_pop": 19000.0,
+      "end_pop": 216846.8,
+      "end_density_km2": 0.139,
+      "population": {
+        "-1000": 19000.0,
+        "0": 86682.8,
+        "100": 70369.4,
+        "300": 75955.7,
+        "400": 85479.3,
+        "500": 92793.4,
+        "600": 93528.4,
+        "800": 102093.6,
+        "900": 107385.9,
+        "1000": 125499.0,
+        "1100": 138145.9,
+        "1300": 178007.0,
+        "1400": 193649.6,
+        "1500": 216846.8
+      }
+    }
+  ],
+  "settlement_count": 3185,
+  "observation_count": 11803,
+  "population_scope_counts": {
+    "city_proper": 3185,
+    "metro": 0
+  },
+  "countries": [
+    "Angola",
+    "Botswana",
+    "Burundi",
+    "Cameroon",
+    "Central African Republic",
+    "Democratic Republic of the Congo",
+    "Equatorial Guinea",
+    "Ethiopia",
+    "Gabon",
+    "Kenya",
+    "Lesotho",
+    "Malawi",
+    "Mozambique",
+    "Namibia",
+    "Nigeria",
+    "Republic of the Congo",
+    "Rwanda",
+    "Somalia",
+    "South Africa",
+    "South Sudan",
+    "Uganda",
+    "United Republic of Tanzania",
+    "Zambia",
+    "Zimbabwe",
+    "eSwatini"
+  ],
+  "settlements_by_country": {
+    "United Republic of Tanzania": 387,
+    "South Africa": 373,
+    "Democratic Republic of the Congo": 338,
+    "Kenya": 335,
+    "Nigeria": 217,
+    "Uganda": 212,
+    "Cameroon": 168,
+    "Republic of the Congo": 141,
+    "Zimbabwe": 137,
+    "Angola": 101,
+    "Gabon": 100,
+    "Burundi": 94,
+    "Mozambique": 91,
+    "Rwanda": 83,
+    "Zambia": 82,
+    "Namibia": 50,
+    "Botswana": 47,
+    "Central African Republic": 45,
+    "Ethiopia": 44,
+    "Somalia": 38,
+    "Malawi": 34,
+    "South Sudan": 31,
+    "Lesotho": 18,
+    "Equatorial Guinea": 12,
+    "eSwatini": 7
+  },
+  "top_settlements": [
+    {
+      "key": "Mbanza Congo-Angola",
+      "name": "Mbanza Congo",
+      "country": "Angola",
+      "coords": [
+        -6.2526,
+        14.2271
+      ],
+      "lat": -6.2526,
+      "lon": 14.2271,
+      "peak_pop": 38000,
+      "peak_year": 1491,
+      "min_year": 1400,
+      "max_year": 1500,
+      "observation_count": 3,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 1390,
+      "evidence_basis": {
+        "category": "official_census_enumeration+colonial_administrative_record+archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+          "INE Angola (1970-2024) (via citypopulation.de)",
+          "Thornton, J.K. (1983). The Kingdom of Kongo: Civil War and Transition, 1641-1718",
+          "Thornton, J.K. (2000). Mbanza Kongo/Sao Salvador: Kongo's Holy City (in Anderson & Rathbone, Africa's Urban Past)"
+        ]
+      },
+      "sources": [
+        "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+        "INE Angola (1970-2024) (via citypopulation.de)",
+        "Thornton, J.K. (1983). The Kingdom of Kongo: Civil War and Transition, 1641-1718",
+        "Thornton, J.K. (2000). Mbanza Kongo/Sao Salvador: Kongo's Holy City (in Anderson & Rathbone, Africa's Urban Past)"
+      ],
+      "population": {
+        "1400": 14500,
+        "1491": 38000,
+        "1500": 22521
+      }
+    },
+    {
+      "key": "Muqdisho-Somalia",
+      "name": "Muqdisho",
+      "country": "Somalia",
+      "coords": [
+        2.0587,
+        45.3131
+      ],
+      "lat": 2.0587,
+      "lon": 45.3131,
+      "peak_pop": 24800,
+      "peak_year": 1331,
+      "min_year": 1000,
+      "max_year": 1500,
+      "observation_count": 7,
+      "population_scope": "city_proper",
+      "is_capital": true,
+      "foundation_year": 900,
+      "evidence_basis": {
+        "category": "official_census_enumeration",
+        "scope": "city_proper",
+        "primary_sources": [
+          "SNBS Somalia & Somaliland (1975-2014) (via citypopulation.de)",
+          "Ibn Battuta (1331) Rihla",
+          "Guillain, C. (1856) Documents sur l'Afrique orientale (1848 eyewitness: ~5,000)",
+          "Chittick, N. (1982) Mediaeval Mogadishu, Paideuma 28"
+        ]
+      },
+      "sources": [
+        "SNBS Somalia & Somaliland (1975-2014) (via citypopulation.de)",
+        "Ibn Battuta (1331) Rihla",
+        "Guillain, C. (1856) Documents sur l'Afrique orientale (1848 eyewitness: ~5,000)",
+        "Chittick, N. (1982) Mediaeval Mogadishu, Paideuma 28"
+      ],
+      "population": {
+        "1000": 6400,
+        "1200": 20380,
+        "1220": 18500,
+        "1300": 21023,
+        "1331": 24800,
+        "1400": 21622,
+        "1500": 11480
+      }
+    },
+    {
+      "key": "Igbidu-Nigeria",
+      "name": "Igbidu",
+      "country": "Nigeria",
+      "coords": [
+        6.0662,
+        8.0174
+      ],
+      "lat": 6.0662,
+      "lon": 8.0174,
+      "peak_pop": 21624,
+      "peak_year": 1500,
+      "min_year": 1500,
+      "max_year": 1500,
+      "observation_count": 1,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": null,
+      "evidence_basis": {
+        "category": "official_census_enumeration+colonial_administrative_record",
+        "scope": "city_proper",
+        "primary_sources": [
+          "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+          "Nigeria Department of Statistics (1954) Population Census of the Eastern Region of Nigeria, 1953 (Lagos: Government Printer)",
+          "Talbot, P.A. (1926) The Peoples of Southern Nigeria, Vol. IV: Linguistics and Statistics (1921 Census) (London: Oxford University Press)",
+          "Northrup, D. (1978) Trade Without Rulers: Pre-Colonial Economic Development in South-Eastern Nigeria (Oxford: Clarendon Press)"
+        ]
+      },
+      "sources": [
+        "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+        "Nigeria Department of Statistics (1954) Population Census of the Eastern Region of Nigeria, 1953 (Lagos: Government Printer)",
+        "Talbot, P.A. (1926) The Peoples of Southern Nigeria, Vol. IV: Linguistics and Statistics (1921 Census) (London: Oxford University Press)",
+        "Northrup, D. (1978) Trade Without Rulers: Pre-Colonial Economic Development in South-Eastern Nigeria (Oxford: Clarendon Press)"
+      ],
+      "population": {
+        "1500": 21624
+      }
+    },
+    {
+      "key": "Great Zimbabwe-Zimbabwe",
+      "name": "Great Zimbabwe",
+      "country": "Zimbabwe",
+      "coords": [
+        -20.2675,
+        30.9333
+      ],
+      "lat": -20.2675,
+      "lon": 30.9333,
+      "peak_pop": 20202,
+      "peak_year": 1400,
+      "min_year": 1100,
+      "max_year": 1500,
+      "observation_count": 11,
+      "population_scope": "city_proper",
+      "is_capital": true,
+      "foundation_year": 1050,
+      "evidence_basis": {
+        "category": "archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "Chirikure, S. et al. (2017) What Was the Population of Great Zimbabwe (CE1000-1800)?, PLoS ONE 12(6): e0178335",
+          "Huffman, T. N. (1981) Snakes and Birds / Handbook to the Iron Age",
+          "Pikirayi, I. (2001) The Zimbabwe Culture: Origins and Decline of Southern Zambezian States (AltaMira)",
+          "Huffman, T.N. (1986). Iron Age Settlement Patterns and the Origins of Class Distinction in Southern Africa (in Advances in World Archaeology 5)"
+        ]
+      },
+      "sources": [
+        "Chirikure, S. et al. (2017) What Was the Population of Great Zimbabwe (CE1000-1800)?, PLoS ONE 12(6): e0178335",
+        "Huffman, T. N. (1981) Snakes and Birds / Handbook to the Iron Age",
+        "Pikirayi, I. (2001) The Zimbabwe Culture: Origins and Decline of Southern Zambezian States (AltaMira)",
+        "Huffman, T.N. (1986). Iron Age Settlement Patterns and the Origins of Class Distinction in Southern Africa (in Advances in World Archaeology 5)"
+      ],
+      "population": {
+        "1100": 2400,
+        "1150": 2472,
+        "1200": 1850,
+        "1250": 9600,
+        "1300": 20005,
+        "1350": 10800,
+        "1400": 20202,
+        "1420": 18200,
+        "1450": 6400,
+        "1480": 4317,
+        "1500": 2800
+      }
+    },
+    {
+      "key": "Owo-Nigeria",
+      "name": "Owo",
+      "country": "Nigeria",
+      "coords": [
+        7.2023,
+        5.585
+      ],
+      "lat": 7.2023,
+      "lon": 5.585,
+      "peak_pop": 18600,
+      "peak_year": 1500,
+      "min_year": 1200,
+      "max_year": 1500,
+      "observation_count": 5,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 1100,
+      "evidence_basis": {
+        "category": "official_census_enumeration+colonial_administrative_record+archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "NPC / NBS Nigeria (1991-2006) (via citypopulation.de)",
+          "UNSD Demographic Yearbook Table 8",
+          "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+          "Eyo (1976) Igbo'Laja, Owo"
+        ]
+      },
+      "sources": [
+        "NPC / NBS Nigeria (1991-2006) (via citypopulation.de)",
+        "UNSD Demographic Yearbook Table 8",
+        "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+        "Eyo (1976) Igbo'Laja, Owo"
+      ],
+      "population": {
+        "1200": 3609,
+        "1300": 5091,
+        "1350": 11400,
+        "1400": 7528,
+        "1500": 18600
+      }
+    },
+    {
+      "key": "Mombasa-Kenya",
+      "name": "Mombasa",
+      "country": "Kenya",
+      "coords": [
+        -3.9872,
+        39.708
+      ],
+      "lat": -3.9872,
+      "lon": 39.708,
+      "peak_pop": 17149,
+      "peak_year": 1500,
+      "min_year": 1000,
+      "max_year": 1500,
+      "observation_count": 7,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 950,
+      "evidence_basis": {
+        "category": "official_census_enumeration+colonial_administrative_record+archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "KNBS Kenya (1969-2019) (via citypopulation.de)",
+          "UNSD Demographic Yearbook Table 8",
+          "Sassoon, H. (1980). Excavations at the Site of Early Mombasa. Azania 15: 1-42",
+          "Berg, F.J. (1968). The Swahili Community of Mombasa, 1500-1900. Journal of African History 9: 35-56"
+        ]
+      },
+      "sources": [
+        "KNBS Kenya (1969-2019) (via citypopulation.de)",
+        "UNSD Demographic Yearbook Table 8",
+        "Sassoon, H. (1980). Excavations at the Site of Early Mombasa. Azania 15: 1-42",
+        "Berg, F.J. (1968). The Swahili Community of Mombasa, 1500-1900. Journal of African History 9: 35-56"
+      ],
+      "population": {
+        "1000": 9481,
+        "1050": 2400,
+        "1200": 3650,
+        "1300": 14975,
+        "1331": 6800,
+        "1400": 16029,
+        "1500": 17149
+      }
+    },
+    {
+      "key": "Kilwa Kisiwani-United Republic of Tanzania",
+      "name": "Kilwa Kisiwani",
+      "country": "United Republic of Tanzania",
+      "coords": [
+        -8.96,
+        39.5
+      ],
+      "lat": -8.96,
+      "lon": 39.5,
+      "peak_pop": 16625,
+      "peak_year": 1400,
+      "min_year": 850,
+      "max_year": 1500,
+      "observation_count": 11,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 800,
+      "evidence_basis": {
+        "category": "colonial_administrative_record+archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "Chittick, H.N. (1974). Kilwa: An Islamic Trading City on the East African Coast (2 vols., BIEA)",
+          "Wynne-Jones, S. (2016). A Material Culture: Consumption and Materiality on the Coast of Precolonial East Africa",
+          "da Gama (1502) & Correa (~12,000); Almeida (1505, ~4,000 post-sack); Morice (1776); Fletcher (2000) 47 ha nucleated stone core",
+          "Spatio-Temporal Boundaries of African Civilizations Reconsidered, Part 2"
+        ]
+      },
+      "sources": [
+        "Chittick, H.N. (1974). Kilwa: An Islamic Trading City on the East African Coast (2 vols., BIEA)",
+        "Wynne-Jones, S. (2016). A Material Culture: Consumption and Materiality on the Coast of Precolonial East Africa",
+        "da Gama (1502) & Correa (~12,000); Almeida (1505, ~4,000 post-sack); Morice (1776); Fletcher (2000) 47 ha nucleated stone core",
+        "Spatio-Temporal Boundaries of African Civilizations Reconsidered, Part 2"
+      ],
+      "population": {
+        "850": 950,
+        "1000": 2650,
+        "1050": 2800,
+        "1150": 4820,
+        "1200": 6400,
+        "1300": 11250,
+        "1331": 11500,
+        "1350": 14680,
+        "1400": 16625,
+        "1450": 14800,
+        "1500": 11276
+      }
+    },
+    {
+      "key": "Atani-Nigeria",
+      "name": "Atani",
+      "country": "Nigeria",
+      "coords": [
+        6.0128,
+        6.7477
+      ],
+      "lat": 6.0128,
+      "lon": 6.7477,
+      "peak_pop": 13717,
+      "peak_year": 1500,
+      "min_year": 1500,
+      "max_year": 1500,
+      "observation_count": 1,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": null,
+      "evidence_basis": {
+        "category": "official_census_enumeration",
+        "scope": "city_proper",
+        "primary_sources": [
+          "Colony and Protectorate of Nigeria (1933) Census of Nigeria, 1931, Vol. III: Southern Provinces (London: Crown Agents)",
+          "Talbot, P.A. (1926) The Peoples of Southern Nigeria, Vol. IV: Linguistics and Statistics (1921 Census) (London: Oxford University Press)",
+          "Ryder, A.F.C. (1969) Benin and the Europeans, 1485-1897 (London: Longmans)",
+          "Bradbury, R.E. (1957) The Benin Kingdom and the Edo-Speaking Peoples of South-Western Nigeria (London: IAI)"
+        ]
+      },
+      "sources": [
+        "Colony and Protectorate of Nigeria (1933) Census of Nigeria, 1931, Vol. III: Southern Provinces (London: Crown Agents)",
+        "Talbot, P.A. (1926) The Peoples of Southern Nigeria, Vol. IV: Linguistics and Statistics (1921 Census) (London: Oxford University Press)",
+        "Ryder, A.F.C. (1969) Benin and the Europeans, 1485-1897 (London: Longmans)",
+        "Bradbury, R.E. (1957) The Benin Kingdom and the Edo-Speaking Peoples of South-Western Nigeria (London: IAI)"
+      ],
+      "population": {
+        "1500": 13717
+      }
+    },
+    {
+      "key": "Okpoko-Nigeria",
+      "name": "Okpoko",
+      "country": "Nigeria",
+      "coords": [
+        5.726,
+        6.6857
+      ],
+      "lat": 5.726,
+      "lon": 6.6857,
+      "peak_pop": 11010,
+      "peak_year": 1500,
+      "min_year": 1500,
+      "max_year": 1500,
+      "observation_count": 1,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": null,
+      "evidence_basis": {
+        "category": "official_census_enumeration",
+        "scope": "city_proper",
+        "primary_sources": [
+          "NPC / NBS Nigeria (1991-2006) (via citypopulation.de)",
+          "Colony and Protectorate of Nigeria (1933) Census of Nigeria, 1931, Vol. III: Southern Provinces (London: Crown Agents)",
+          "Talbot, P.A. (1926) The Peoples of Southern Nigeria, Vol. IV: Linguistics and Statistics (1921 Census) (London: Oxford University Press)",
+          "Ryder, A.F.C. (1969) Benin and the Europeans, 1485-1897 (London: Longmans)"
+        ]
+      },
+      "sources": [
+        "NPC / NBS Nigeria (1991-2006) (via citypopulation.de)",
+        "Colony and Protectorate of Nigeria (1933) Census of Nigeria, 1931, Vol. III: Southern Provinces (London: Crown Agents)",
+        "Talbot, P.A. (1926) The Peoples of Southern Nigeria, Vol. IV: Linguistics and Statistics (1921 Census) (London: Oxford University Press)",
+        "Ryder, A.F.C. (1969) Benin and the Europeans, 1485-1897 (London: Longmans)"
+      ],
+      "population": {
+        "1500": 11010
+      }
+    },
+    {
+      "key": "Mushenge-Democratic Republic of the Congo",
+      "name": "Mushenge",
+      "country": "Democratic Republic of the Congo",
+      "coords": [
+        -4.432,
+        21.148
+      ],
+      "lat": -4.432,
+      "lon": 21.148,
+      "peak_pop": 10445,
+      "peak_year": 1440,
+      "min_year": 920,
+      "max_year": 1440,
+      "observation_count": 3,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": null,
+      "evidence_basis": {
+        "category": "archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "Wotzka, H.-P. (1995) Studien zur Archaologie des zentralafrikanischen Regenwaldes: Die Keramik des inneren Zaire-Beckens, Heinrich-Barth-Institut",
+          "Eggert, M.K.H. (1993) Central Africa and the Archaeology of the Equatorial Rainforest: Reflections on Some Major Topics, in Shaw et al. The Archaeology of Africa"
+        ]
+      },
+      "sources": [
+        "Wotzka, H.-P. (1995) Studien zur Archaologie des zentralafrikanischen Regenwaldes: Die Keramik des inneren Zaire-Beckens, Heinrich-Barth-Institut",
+        "Eggert, M.K.H. (1993) Central Africa and the Archaeology of the Equatorial Rainforest: Reflections on Some Major Topics, in Shaw et al. The Archaeology of Africa"
+      ],
+      "population": {
+        "920": 4007,
+        "1240": 8253,
+        "1440": 10445
+      }
+    },
+    {
+      "key": "Sofala-Mozambique",
+      "name": "Sofala",
+      "country": "Mozambique",
+      "coords": [
+        -20.15,
+        34.7167
+      ],
+      "lat": -20.15,
+      "lon": 34.7167,
+      "peak_pop": 10442,
+      "peak_year": 1400,
+      "min_year": 1000,
+      "max_year": 1500,
+      "observation_count": 8,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 915,
+      "evidence_basis": {
+        "category": "colonial_administrative_record",
+        "scope": "city_proper",
+        "primary_sources": [
+          "MacGonagle, E. (2008) Mightier than the Sword: The Portuguese Pen in Ndau History (10,000 around Sofala bay in 1505)",
+          "Newitt, M. (1995) A History of Mozambique (Indiana Univ. Press)",
+          "Barbosa, D. (1518); dos Santos, J. (1609). Ethiopia Oriental (694 baptisms in 4 years at Sofala)",
+          "Newitt, M. (1995). A History of Mozambique; Mightier than the Sword (~10,000 residents around Sofala Bay in 1505)"
+        ]
+      },
+      "sources": [
+        "MacGonagle, E. (2008) Mightier than the Sword: The Portuguese Pen in Ndau History (10,000 around Sofala bay in 1505)",
+        "Newitt, M. (1995) A History of Mozambique (Indiana Univ. Press)",
+        "Barbosa, D. (1518); dos Santos, J. (1609). Ethiopia Oriental (694 baptisms in 4 years at Sofala)",
+        "Newitt, M. (1995). A History of Mozambique; Mightier than the Sword (~10,000 residents around Sofala Bay in 1505)"
+      ],
+      "population": {
+        "1000": 4508,
+        "1050": 1450,
+        "1100": 3153,
+        "1200": 7019,
+        "1300": 4800,
+        "1350": 6347,
+        "1400": 10442,
+        "1500": 8161
+      }
+    },
+    {
+      "key": "Malindi-Kenya",
+      "name": "Malindi",
+      "country": "Kenya",
+      "coords": [
+        -3.1953,
+        40.0996
+      ],
+      "lat": -3.1953,
+      "lon": 40.0996,
+      "peak_pop": 10223,
+      "peak_year": 1500,
+      "min_year": 1000,
+      "max_year": 1500,
+      "observation_count": 8,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 1000,
+      "evidence_basis": {
+        "category": "official_census_enumeration+colonial_administrative_record",
+        "scope": "city_proper",
+        "primary_sources": [
+          "KNBS Kenya (1969-2019) (via citypopulation.de)",
+          "UNSD Demographic Yearbook Table 8",
+          "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+          "Martin, E.B. (1973). The History of Malindi: A Geographical Analysis of an East African Coastal Town"
+        ]
+      },
+      "sources": [
+        "KNBS Kenya (1969-2019) (via citypopulation.de)",
+        "UNSD Demographic Yearbook Table 8",
+        "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+        "Martin, E.B. (1973). The History of Malindi: A Geographical Analysis of an East African Coastal Town"
+      ],
+      "population": {
+        "1000": 4741,
+        "1150": 1840,
+        "1200": 1600,
+        "1300": 8059,
+        "1350": 4120,
+        "1400": 4200,
+        "1498": 6000,
+        "1500": 10223
+      }
+    },
+    {
+      "key": "Okpogho-Nigeria",
+      "name": "Okpogho",
+      "country": "Nigeria",
+      "coords": [
+        6.4461,
+        7.3186
+      ],
+      "lat": 6.4461,
+      "lon": 7.3186,
+      "peak_pop": 9469,
+      "peak_year": 1500,
+      "min_year": 1500,
+      "max_year": 1500,
+      "observation_count": 1,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": null,
+      "evidence_basis": {
+        "category": "official_census_enumeration+colonial_administrative_record",
+        "scope": "city_proper",
+        "primary_sources": [
+          "UNSD Demographic Yearbook Table 8",
+          "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+          "Nigeria Department of Statistics (1954) Population Census of the Eastern Region of Nigeria, 1953 (Lagos: Government Printer)",
+          "Talbot, P.A. (1926) The Peoples of Southern Nigeria, Vol. IV: Linguistics and Statistics (1921 Census) (London: Oxford University Press)"
+        ]
+      },
+      "sources": [
+        "UNSD Demographic Yearbook Table 8",
+        "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+        "Nigeria Department of Statistics (1954) Population Census of the Eastern Region of Nigeria, 1953 (Lagos: Government Printer)",
+        "Talbot, P.A. (1926) The Peoples of Southern Nigeria, Vol. IV: Linguistics and Statistics (1921 Census) (London: Oxford University Press)"
+      ],
+      "population": {
+        "1500": 9469
+      }
+    },
+    {
+      "key": "Marka-Somalia",
+      "name": "Marka",
+      "country": "Somalia",
+      "coords": [
+        1.7147,
+        44.7645
+      ],
+      "lat": 1.7147,
+      "lon": 44.7645,
+      "peak_pop": 9221,
+      "peak_year": 1300,
+      "min_year": 1154,
+      "max_year": 1500,
+      "observation_count": 5,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 1050,
+      "evidence_basis": {
+        "category": "official_census_enumeration+archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "SNBS Somalia & Somaliland (1975-2014) (via citypopulation.de)",
+          "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+          "Al-Idrisi (1154) Nuzhat al-Mushtaq",
+          "Guillain, C. (1856) Documents (~3,000-5,000)"
+        ]
+      },
+      "sources": [
+        "SNBS Somalia & Somaliland (1975-2014) (via citypopulation.de)",
+        "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+        "Al-Idrisi (1154) Nuzhat al-Mushtaq",
+        "Guillain, C. (1856) Documents (~3,000-5,000)"
+      ],
+      "population": {
+        "1154": 3250,
+        "1200": 8145,
+        "1300": 9221,
+        "1400": 6840,
+        "1500": 5878
+      }
+    },
+    {
+      "key": "Pate-Kenya",
+      "name": "Pate",
+      "country": "Kenya",
+      "coords": [
+        -2.141,
+        41.022
+      ],
+      "lat": -2.141,
+      "lon": 41.022,
+      "peak_pop": 8952,
+      "peak_year": 1300,
+      "min_year": 800,
+      "max_year": 1500,
+      "observation_count": 9,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 800,
+      "evidence_basis": {
+        "category": "official_census_enumeration+colonial_administrative_record+archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "Wilson, T.H. & Omar, A.L. (1997). Archaeological Investigations at Pate. Azania 32: 31-76",
+          "Allen, J. de V. (1993). Swahili Origins; Horton, M. (1996); Burton (1872)",
+          "Gambian Studies No. 31 The South Bank of the Gambia Places, People and Population Nyaamina, Jaa",
+          "Wilson, T.H. & Omar, A.L. (1997). Archaeological Investigations at Pate, Azania 32"
+        ]
+      },
+      "sources": [
+        "Wilson, T.H. & Omar, A.L. (1997). Archaeological Investigations at Pate. Azania 32: 31-76",
+        "Allen, J. de V. (1993). Swahili Origins; Horton, M. (1996); Burton (1872)",
+        "Gambian Studies No. 31 The South Bank of the Gambia Places, People and Population Nyaamina, Jaa",
+        "Wilson, T.H. & Omar, A.L. (1997). Archaeological Investigations at Pate, Azania 32"
+      ],
+      "population": {
+        "800": 3996,
+        "900": 920,
+        "950": 980,
+        "1000": 5426,
+        "1200": 2800,
+        "1300": 8952,
+        "1400": 6120,
+        "1450": 5600,
+        "1500": 7649
+      }
+    },
+    {
+      "key": "Barawa E Al Bambar-Somalia",
+      "name": "Barawa E Al Bambar",
+      "country": "Somalia",
+      "coords": [
+        1.114,
+        44.0265
+      ],
+      "lat": 1.114,
+      "lon": 44.0265,
+      "peak_pop": 8417,
+      "peak_year": 1400,
+      "min_year": 1000,
+      "max_year": 1500,
+      "observation_count": 5,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 1000,
+      "evidence_basis": {
+        "category": "official_census_enumeration",
+        "scope": "city_proper",
+        "primary_sources": [
+          "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+          "Barbosa, D. (1518) Book of Duarte Barbosa",
+          "Guillain, C. (1856) Documents (~4,000-5,000)",
+          "Cassanelli, L. V. (1982) The Shaping of Somali Society"
+        ]
+      },
+      "sources": [
+        "OECD/SWAC Africapolis 2024 Update (1950-2025)",
+        "Barbosa, D. (1518) Book of Duarte Barbosa",
+        "Guillain, C. (1856) Documents (~4,000-5,000)",
+        "Cassanelli, L. V. (1982) The Shaping of Somali Society"
+      ],
+      "population": {
+        "1000": 4357,
+        "1200": 3850,
+        "1300": 7945,
+        "1400": 8417,
+        "1500": 4598
+      }
+    },
+    {
+      "key": "Mbanza Mpangu-Democratic Republic of the Congo",
+      "name": "Mbanza Mpangu",
+      "country": "Democratic Republic of the Congo",
+      "coords": [
+        -5.424,
+        15.168
+      ],
+      "lat": -5.424,
+      "lon": 15.168,
+      "peak_pop": 7937,
+      "peak_year": 1440,
+      "min_year": 910,
+      "max_year": 1440,
+      "observation_count": 3,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": null,
+      "evidence_basis": {
+        "category": "historical_monograph_synthesis",
+        "scope": "city_proper",
+        "primary_sources": [
+          "Bostoen, K. & Brinkman, I. (2018) The Kongo Kingdom: The Origins, Dynamics and Cosmopolitan Culture of an African Polity, Cambridge University Press",
+          "Clist, B., de Maret, P. & Bostoen, K. (2018) Une archeologie des provinces septentrionales du royaume Kongo, Archaeopress"
+        ]
+      },
+      "sources": [
+        "Bostoen, K. & Brinkman, I. (2018) The Kongo Kingdom: The Origins, Dynamics and Cosmopolitan Culture of an African Polity, Cambridge University Press",
+        "Clist, B., de Maret, P. & Bostoen, K. (2018) Une archeologie des provinces septentrionales du royaume Kongo, Archaeopress"
+      ],
+      "population": {
+        "910": 3176,
+        "1240": 6588,
+        "1440": 7937
+      }
+    },
+    {
+      "key": "Igbo Ukwu-Nigeria",
+      "name": "Igbo Ukwu",
+      "country": "Nigeria",
+      "coords": [
+        6.018,
+        7.0203
+      ],
+      "lat": 6.018,
+      "lon": 7.0203,
+      "peak_pop": 7620,
+      "peak_year": 1400,
+      "min_year": 900,
+      "max_year": 1500,
+      "observation_count": 7,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": 800,
+      "evidence_basis": {
+        "category": "official_census_enumeration+archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "NPC / NBS Nigeria (1991-2006) (via citypopulation.de)",
+          "Shaw (1970) Igbo-Ukwu: An Account of Archaeological Discoveries in Eastern Nigeria",
+          "Onwuejeogwu (1981) An Igbo Civilization: Nri Kingdom and Hegemony",
+          "Census of Nigeria (1952)"
+        ]
+      },
+      "sources": [
+        "NPC / NBS Nigeria (1991-2006) (via citypopulation.de)",
+        "Shaw (1970) Igbo-Ukwu: An Account of Archaeological Discoveries in Eastern Nigeria",
+        "Onwuejeogwu (1981) An Igbo Civilization: Nri Kingdom and Hegemony",
+        "Census of Nigeria (1952)"
+      ],
+      "population": {
+        "900": 5420,
+        "1000": 4068,
+        "1150": 6840,
+        "1200": 2617,
+        "1300": 1415,
+        "1400": 7620,
+        "1500": 4400
+      }
+    },
+    {
+      "key": "Ntamo Pool-Republic of the Congo",
+      "name": "Ntamo Pool",
+      "country": "Republic of the Congo",
+      "coords": [
+        -4.212,
+        15.324
+      ],
+      "lat": -4.212,
+      "lon": 15.324,
+      "peak_pop": 7592,
+      "peak_year": 1340,
+      "min_year": 640,
+      "max_year": 1340,
+      "observation_count": 3,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": null,
+      "evidence_basis": {
+        "category": "archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "Denbow, J. (2014) The Archaeology and Ethnography of Central Africa, Cambridge University Press",
+          "Lanfranchi, R. & Clist, B. (1991) Aux origines de l'Afrique centrale, CICIBA Libreville"
+        ]
+      },
+      "sources": [
+        "Denbow, J. (2014) The Archaeology and Ethnography of Central Africa, Cambridge University Press",
+        "Lanfranchi, R. & Clist, B. (1991) Aux origines de l'Afrique centrale, CICIBA Libreville"
+      ],
+      "population": {
+        "640": 2904,
+        "1040": 6087,
+        "1340": 7592
+      }
+    },
+    {
+      "key": "Amaigbo-Nigeria",
+      "name": "Amaigbo",
+      "country": "Nigeria",
+      "coords": [
+        5.7302,
+        7.1151
+      ],
+      "lat": 5.7302,
+      "lon": 7.1151,
+      "peak_pop": 7503,
+      "peak_year": 1500,
+      "min_year": 780,
+      "max_year": 1500,
+      "observation_count": 4,
+      "population_scope": "city_proper",
+      "is_capital": false,
+      "foundation_year": null,
+      "evidence_basis": {
+        "category": "official_census_enumeration+colonial_administrative_record+archaeological_radiocarbon_survey",
+        "scope": "city_proper",
+        "primary_sources": [
+          "NPC / NBS Nigeria (1991-2006) (via citypopulation.de)",
+          "Eze-Uzomaka, P.I. (2000) Museums, Archaeologists and Indigenous People: Archaeology and the Public in Nigeria, BAR International Series 904",
+          "Hartle, D.D. (1967) Archaeology in Eastern Nigeria, Nigeria Magazine 93",
+          "Nigeria Department of Statistics (1954) Population Census of the Eastern Region of Nigeria, 1953 (Lagos: Government Printer)"
+        ]
+      },
+      "sources": [
+        "NPC / NBS Nigeria (1991-2006) (via citypopulation.de)",
+        "Eze-Uzomaka, P.I. (2000) Museums, Archaeologists and Indigenous People: Archaeology and the Public in Nigeria, BAR International Series 904",
+        "Hartle, D.D. (1967) Archaeology in Eastern Nigeria, Nigeria Magazine 93",
+        "Nigeria Department of Statistics (1954) Population Census of the Eastern Region of Nigeria, 1953 (Lagos: Government Printer)"
+      ],
+      "population": {
+        "780": 2405,
+        "1120": 4796,
+        "1380": 5778,
+        "1500": 7503
+      }
+    }
+  ],
+  "zipf_alpha": 0.4728,
+  "zipf_q": 0.4728,
+  "zipf_r2": 0.9777,
+  "rank_size": {
+    "n_with_pop": 3185,
+    "fit_valid": true,
+    "n_fit": 180,
+    "slope": -0.4728,
+    "zipf_q": 0.4728,
+    "intercept": 4.5416,
+    "r2": 0.9777,
+    "full_slope": -0.8731,
+    "full_zipf_q": 0.8731,
+    "full_r2": 0.8531
+  },
+  "subregion_settlement_distribution": [
+    {
+      "id": "khoisan_kalahari_cape_namib",
+      "name": "Khoekhoe and San Cape, Namib and Kalahari",
+      "settlement_count": 151,
+      "observation_count": 810,
+      "peak_pop_sum": 67672,
+      "top_settlements": [
+        "Aspoort Cave",
+        "Reception Shelter",
+        "De Hangen",
+        "Masari"
+      ]
+    },
+    {
+      "id": "swahili_kilwa_coast",
+      "name": "Swahili City-States (Lamu, Mombasa, Zanzibar, Kilwa)",
+      "settlement_count": 395,
+      "observation_count": 1412,
+      "peak_pop_sum": 451805,
+      "top_settlements": [
+        "Muqdisho",
+        "Mombasa",
+        "Kilwa Kisiwani",
+        "Malindi"
+      ]
+    },
+    {
+      "id": "upemba_katanga_luba_lunda",
+      "name": "Upemba Depression, Katanga and Proto-Luba",
+      "settlement_count": 157,
+      "observation_count": 397,
+      "peak_pop_sum": 154830,
+      "top_settlements": [
+        "Mulongo Upemba",
+        "Sanga",
+        "Ilunga Kabale",
+        "Lago Dilolo"
+      ]
+    },
+    {
+      "id": "great_zimbabwe_mapungubwe",
+      "name": "Mapungubwe, Great Zimbabwe and Mutapa",
+      "settlement_count": 321,
+      "observation_count": 1673,
+      "peak_pop_sum": 387351,
+      "top_settlements": [
+        "Great Zimbabwe",
+        "Sofala",
+        "Mapungubwe",
+        "Khami"
+      ]
+    },
+    {
+      "id": "central_congo_mongo_ubangi",
+      "name": "Inner Congo Basin, Mongo and Ubangi-Uele",
+      "settlement_count": 80,
+      "observation_count": 260,
+      "peak_pop_sum": 76912,
+      "top_settlements": [
+        "Mushenge",
+        "Bolondo",
+        "Batalimo",
+        "Maluba"
+      ]
+    },
+    {
+      "id": "kongo_lower_congo_angola",
+      "name": "Lower Congo, Kingdom of Kongo and Angola",
+      "settlement_count": 209,
+      "observation_count": 625,
+      "peak_pop_sum": 265154,
+      "top_settlements": [
+        "Mbanza Congo",
+        "Mbanza Mpangu",
+        "Ntamo Pool",
+        "Kindoki"
+      ]
+    },
+    {
+      "id": "southeastern_nguni_sotho",
+      "name": "Highveld Sotho-Tswana and Nguni Iron Age",
+      "settlement_count": 261,
+      "observation_count": 1316,
+      "peak_pop_sum": 273378,
+      "top_settlements": [
+        "Moxomatsi",
+        "Suikerbosrand",
+        "Olifantspoort",
+        "Phalaborwa-Kgopolwe"
+      ]
+    },
+    {
+      "id": "great_lakes_urewe_kitara",
+      "name": "Great Lakes Urewe Core (Kitara, Rwanda)",
+      "settlement_count": 546,
+      "observation_count": 1411,
+      "peak_pop_sum": 435254,
+      "top_settlements": [
+        "Bigo bya Mugenyi",
+        "Ntusi",
+        "Kanyinya",
+        "Ramba"
+      ]
+    },
+    {
+      "id": "zambezi_maravi_ingombe",
+      "name": "Zambezi Corridor, Maravi and Ingombe Ilede",
+      "settlement_count": 80,
+      "observation_count": 344,
+      "peak_pop_sum": 70542,
+      "top_settlements": [
+        "Mankhamba",
+        "Area FW",
+        "Longwe Hill",
+        "Nkhudzi"
+      ]
+    },
+    {
+      "id": "western_equatorial_forest",
+      "name": "Western Equatorial Rainforest (Ogooue-Sangha)",
+      "settlement_count": 230,
+      "observation_count": 952,
+      "peak_pop_sum": 178169,
+      "top_settlements": [
+        "Buali",
+        "Mindouli Copper",
+        "Sinnda Site",
+        "Kitina"
+      ]
+    },
+    {
+      "id": "east_african_rift_savanna",
+      "name": "East African Rift Pastoralists and Savanna",
+      "settlement_count": 320,
+      "observation_count": 1228,
+      "peak_pop_sum": 268473,
+      "top_settlements": [
+        "Engaruka",
+        "Jangwani",
+        "Sale Sonjo",
+        "Ohinga"
+      ]
+    },
+    {
+      "id": "cameroon_bantu_homeland",
+      "name": "Cameroon Grassfields Bantu Homeland",
+      "settlement_count": 371,
+      "observation_count": 1205,
+      "peak_pop_sum": 651195,
+      "top_settlements": [
+        "Igbidu",
+        "Atani",
+        "Okpoko",
+        "Okpogho"
+      ]
+    }
+  ],
+  "wave_saturation_stats": {
+    "waves_completed": 4,
+    "ledger_included": 3185,
+    "ledger_excluded": 725,
+    "wave1_count": 724,
+    "wave2_count": 0,
+    "wave3_count": 1989,
+    "wave4_gap_sweep_added": 1469,
+    "marginal_gain_pct": 1.9,
+    "empty_inhabited_subregions": 0,
+    "subregions_covered": "12/12",
+    "unique_peak_ratio": 0.5071,
+    "iqr_log10": 0.577,
+    "jurisdiction_coverage": {
+      "Somalia": {
+        "city_proper": 38,
+        "metro": 0,
+        "observations": 119,
+        "settlements": 38
+      },
+      "Mozambique": {
+        "city_proper": 91,
+        "metro": 0,
+        "observations": 394,
+        "settlements": 91
+      },
+      "Zambia": {
+        "city_proper": 82,
+        "metro": 0,
+        "observations": 500,
+        "settlements": 82
+      },
+      "Zimbabwe": {
+        "city_proper": 137,
+        "metro": 0,
+        "observations": 673,
+        "settlements": 137
+      },
+      "South Africa": {
+        "city_proper": 373,
+        "metro": 0,
+        "observations": 1882,
+        "settlements": 373
+      },
+      "Botswana": {
+        "city_proper": 47,
+        "metro": 0,
+        "observations": 261,
+        "settlements": 47
+      },
+      "Nigeria": {
+        "city_proper": 217,
+        "metro": 0,
+        "observations": 469,
+        "settlements": 217
+      },
+      "Uganda": {
+        "city_proper": 212,
+        "metro": 0,
+        "observations": 485,
+        "settlements": 212
+      },
+      "Kenya": {
+        "city_proper": 335,
+        "metro": 0,
+        "observations": 1253,
+        "settlements": 335
+      },
+      "Burundi": {
+        "city_proper": 94,
+        "metro": 0,
+        "observations": 142,
+        "settlements": 94
+      },
+      "Angola": {
+        "city_proper": 101,
+        "metro": 0,
+        "observations": 225,
+        "settlements": 101
+      },
+      "Ethiopia": {
+        "city_proper": 44,
+        "metro": 0,
+        "observations": 96,
+        "settlements": 44
+      },
+      "Rwanda": {
+        "city_proper": 83,
+        "metro": 0,
+        "observations": 272,
+        "settlements": 83
+      },
+      "Democratic Republic of the Congo": {
+        "city_proper": 338,
+        "metro": 0,
+        "observations": 893,
+        "settlements": 338
+      },
+      "Cameroon": {
+        "city_proper": 168,
+        "metro": 0,
+        "observations": 720,
+        "settlements": 168
+      },
+      "United Republic of Tanzania": {
+        "city_proper": 387,
+        "metro": 0,
+        "observations": 1448,
+        "settlements": 387
+      },
+      "Gabon": {
+        "city_proper": 100,
+        "metro": 0,
+        "observations": 408,
+        "settlements": 100
+      },
+      "Malawi": {
+        "city_proper": 34,
+        "metro": 0,
+        "observations": 147,
+        "settlements": 34
+      },
+      "South Sudan": {
+        "city_proper": 31,
+        "metro": 0,
+        "observations": 156,
+        "settlements": 31
+      },
+      "Republic of the Congo": {
+        "city_proper": 141,
+        "metro": 0,
+        "observations": 580,
+        "settlements": 141
+      },
+      "Central African Republic": {
+        "city_proper": 45,
+        "metro": 0,
+        "observations": 205,
+        "settlements": 45
+      },
+      "eSwatini": {
+        "city_proper": 7,
+        "metro": 0,
+        "observations": 46,
+        "settlements": 7
+      },
+      "Equatorial Guinea": {
+        "city_proper": 12,
+        "metro": 0,
+        "observations": 42,
+        "settlements": 12
+      },
+      "Lesotho": {
+        "city_proper": 18,
+        "metro": 0,
+        "observations": 101,
+        "settlements": 18
+      },
+      "Namibia": {
+        "city_proper": 50,
+        "metro": 0,
+        "observations": 286,
+        "settlements": 50
+      }
+    }
+  },
+  "subadmin_benchmark_tables": [],
+  "hgis_regime_units": [
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_TIBE",
+      "unit_name": "Tibesti and Borkou-Ennedi",
+      "area_km2": 550970.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_LUAL",
+      "unit_name": "Upemba, Lualaba and Katanga",
+      "area_km2": 550512.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_LIMP",
+      "unit_name": "Limpopo, Save and Zimbabwe Plateau",
+      "area_km2": 527951.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_KASA",
+      "unit_name": "Kasai-Sankuru Basin",
+      "area_km2": 546547.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_UBAN",
+      "unit_name": "Upper Ubangi and Mbomou",
+      "area_km2": 507990.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_DARF",
+      "unit_name": "Darfur Jebel Marra Catchments",
+      "area_km2": 492382.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_TAOU",
+      "unit_name": "Taoudenni and Adrar des Ifoghas",
+      "area_km2": 466690.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_AIR",
+      "unit_name": "Air Massif and Tenere",
+      "area_km2": 467439.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_CUNE",
+      "unit_name": "Cunene and Ovimbundu Highlands",
+      "area_km2": 473076.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_NUBN",
+      "unit_name": "Nubian Nile Cataracts",
+      "area_km2": 160627.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_CONU",
+      "unit_name": "Aruwimi-Ituri and Lualaba North",
+      "area_km2": 471682.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_ORAN",
+      "unit_name": "Lower Orange and Karoo",
+      "area_km2": 410516.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_MRT_S",
+      "unit_name": "Tagant and Southern Mauritania",
+      "area_km2": 438398.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_OKAV",
+      "unit_name": "Okavango Delta and Makgadikgadi",
+      "area_km2": 425457.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_NAMB",
+      "unit_name": "Namib Escarpment and Fish River",
+      "area_km2": 406886.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_NBEN",
+      "unit_name": "Niger Bend and Gourma",
+      "area_km2": 420035.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_WADA",
+      "unit_name": "Wadai and Batha Basin",
+      "area_km2": 426710.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_ZAMM",
+      "unit_name": "Middle Zambezi, Kafue and Luangwa",
+      "area_km2": 415608.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_TANG",
+      "unit_name": "Malagarasi and Unyamwezi Plateau",
+      "area_km2": 399888.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_SUDD",
+      "unit_name": "Bahr el Ghazal and Sudd Wetlands",
+      "area_km2": 432980.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_CHAD",
+      "unit_name": "Lake Chad and Komadugu-Yobe",
+      "area_km2": 411900.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_CUAN",
+      "unit_name": "Cuanza and Northern Angola",
+      "area_km2": 418412.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_CONW",
+      "unit_name": "Lower Congo and Kouilou-Niari",
+      "area_km2": 406825.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    },
+    {
+      "regime": "R02_ANCIENT_-2000",
+      "year_start": -2000,
+      "year_end": -2000,
+      "country": "BG_ECO",
+      "unit_code": "ECO0_KALA",
+      "unit_name": "Central Kalahari Basin",
+      "area_km2": 372297.0,
+      "source": "HydroBASINS_L6_Africa_z0"
+    }
+  ],
+  "arf_settlement_evidence": [
+    {
+      "settlement_name": "Babungo",
+      "country_or_region": "Cameroon (Grassfields)",
+      "year": 1080,
+      "population": 1600,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "4. Central and Southern Africa/Central and Southern Africa Texts/Babungo, A Study of Iron Production, Trade and Power in 19th Century Ndop Plain Chiefdom, Cameroons.pdf"
+    },
+    {
+      "settlement_name": "Loango",
+      "country_or_region": "Republic of Congo (Loango)",
+      "year": null,
+      "population": 628938,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "4. Central and Southern Africa/Central and Southern Africa Texts/Paths in the Rainforests Toward a History of Political Tradition in Equatorial Africa.pdf"
+    },
+    {
+      "settlement_name": "Mbanza Kongo",
+      "country_or_region": "Angola (Kongo)",
+      "year": 1491,
+      "population": 60000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "9. Population/Population Texts/Africas Development in Historical Perspective.pdf"
+    },
+    {
+      "settlement_name": "Mbanza Kongo",
+      "country_or_region": "Angola (Kongo)",
+      "year": 1550,
+      "population": 100000,
+      "walled_area_ha": null,
+      "evidence_type": "arabic_chronicle",
+      "source_file": "5. General History/9. General/African Civilizations, An Archaeological Perspective, Part 1.pdf"
+    },
+    {
+      "settlement_name": "Mbanza Kongo",
+      "country_or_region": "Angola (Kongo)",
+      "year": null,
+      "population": 100000,
+      "walled_area_ha": null,
+      "evidence_type": "archaeological_estimate",
+      "source_file": "6. Cities/City Texts/Urbanism in the Preindustrial World, Precolonial African Cities, Size and Density.pdf"
+    },
+    {
+      "settlement_name": "Mbanza Kongo",
+      "country_or_region": "Angola (Kongo)",
+      "year": null,
+      "population": null,
+      "walled_area_ha": null,
+      "evidence_type": "house_or_compound_count",
+      "source_file": "6. Cities/City Texts/The History of African Cities South of the Sahara, Bantu Cities.pdf"
+    },
+    {
+      "settlement_name": "Musumba",
+      "country_or_region": "DRC (Lunda)",
+      "year": null,
+      "population": 20000,
+      "walled_area_ha": null,
+      "evidence_type": "portuguese_or_european_record",
+      "source_file": "6. Cities/City Texts/The History of African Cities South of the Sahara, Bantu Cities.pdf"
+    },
+    {
+      "settlement_name": "Bigo",
+      "country_or_region": "Uganda (Interlacustrine)",
+      "year": 1350,
+      "population": null,
+      "walled_area_ha": 320.0,
+      "evidence_type": "archaeological_area",
+      "source_file": "6. Cities/City Layouts/Bigo plan.jpg"
+    },
+    {
+      "settlement_name": "Bigo",
+      "country_or_region": "Uganda (Interlacustrine)",
+      "year": 1550,
+      "population": 100000,
+      "walled_area_ha": null,
+      "evidence_type": "archaeological_estimate",
+      "source_file": "5. General History/4. The Cambridge History of Africa/The Cambridge History of Africa Volume 3, From c. 1050 to c. 1600.pdf"
+    },
+    {
+      "settlement_name": "Gedi",
+      "country_or_region": "Kenya (Swahili)",
+      "year": 1400,
+      "population": null,
+      "walled_area_ha": 18.0,
+      "evidence_type": "archaeological_area",
+      "source_file": "6. Cities/City Layouts/Gedi plan.jpg"
+    },
+    {
+      "settlement_name": "Kilwa Kisiwani",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": 1400,
+      "population": null,
+      "walled_area_ha": 47.0,
+      "evidence_type": "archaeological_area",
+      "source_file": "6. Cities/City Texts/Urbanism in the Preindustrial World, Precolonial African Cities, Size and Density.pdf"
+    },
+    {
+      "settlement_name": "Kilwa Kisiwani",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": 1502,
+      "population": 12000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "6. Cities/City Texts/Spatio-Temporal Boundaries of African Civilizations Reconsidered, Part 2.pdf"
+    },
+    {
+      "settlement_name": "Kilwa Kisiwani",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": null,
+      "population": 4000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "3. East Africa/Swahili Coast/Swahili Coast Texts/Port Cities and Intruders The Swahili Coast, India, and Portugal in the Early Modern Era.pdf"
+    },
+    {
+      "settlement_name": "Kilwa Kisiwani",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": null,
+      "population": 12000,
+      "walled_area_ha": null,
+      "evidence_type": "archaeological_estimate",
+      "source_file": "3. East Africa/Swahili Coast/Swahili Coast Texts/Kilwa Kisiwani, The Rise of an East African City-State.pdf"
+    },
+    {
+      "settlement_name": "Kilwa Kisiwani",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": null,
+      "population": 4000,
+      "walled_area_ha": null,
+      "evidence_type": "portuguese_or_european_record",
+      "source_file": "10. Governance/Military/Portuguese Fortresses in East Africa.pdf"
+    },
+    {
+      "settlement_name": "Kilwa Kisiwani",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": null,
+      "population": 15500,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "5. General History/4. The Cambridge History of Africa/The Cambridge History of Africa Volume 3, From c. 1050 to c. 1600.pdf"
+    },
+    {
+      "settlement_name": "Lamu",
+      "country_or_region": "Kenya (Swahili)",
+      "year": 1350,
+      "population": null,
+      "walled_area_ha": 7.0,
+      "evidence_type": "archaeological_area",
+      "source_file": "6. Cities/City Texts/A Comparative Study of Thirty City-State Cultures, Swahili.pdf"
+    },
+    {
+      "settlement_name": "Lamu",
+      "country_or_region": "Kenya (Swahili)",
+      "year": null,
+      "population": null,
+      "walled_area_ha": 2600.0,
+      "evidence_type": "archaeological_area",
+      "source_file": "6. Cities/City Texts/Types and Typologies of African Urbanism.pdf"
+    },
+    {
+      "settlement_name": "Lamu",
+      "country_or_region": "Kenya (Swahili)",
+      "year": null,
+      "population": 5000,
+      "walled_area_ha": null,
+      "evidence_type": "archaeological_estimate",
+      "source_file": "5. General History/4. The Cambridge History of Africa/The Cambridge History of Africa Volume 3, From c. 1050 to c. 1600.pdf"
+    },
+    {
+      "settlement_name": "Mombasa",
+      "country_or_region": "Kenya (Swahili)",
+      "year": null,
+      "population": 10000,
+      "walled_area_ha": null,
+      "evidence_type": "archaeological_estimate",
+      "source_file": "10. Governance/Military/Portuguese Fortresses in East Africa.pdf"
+    },
+    {
+      "settlement_name": "Mombasa",
+      "country_or_region": "Kenya (Swahili)",
+      "year": null,
+      "population": 10000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "5. General History/4. The Cambridge History of Africa/The Cambridge History of Africa Volume 3, From c. 1050 to c. 1600.pdf"
+    },
+    {
+      "settlement_name": "Ntusi",
+      "country_or_region": "Uganda (Interlacustrine)",
+      "year": 1100,
+      "population": null,
+      "walled_area_ha": 100.0,
+      "evidence_type": "archaeological_area",
+      "source_file": "6. Cities/City Layouts/Ntusi plan.jpg"
+    },
+    {
+      "settlement_name": "Pate",
+      "country_or_region": "Kenya (Swahili)",
+      "year": null,
+      "population": 20000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "3. East Africa/Swahili Coast/Swahili Coast Texts/Swahili origins Swahili culture and the Shungwaya phenomenon.pdf"
+    },
+    {
+      "settlement_name": "Pemba",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": 1599,
+      "population": 600,
+      "walled_area_ha": null,
+      "evidence_type": "archaeological_estimate",
+      "source_file": "10. Governance/Military/Portuguese Fortresses in East Africa.pdf"
+    },
+    {
+      "settlement_name": "Shanga",
+      "country_or_region": "Kenya (Swahili)",
+      "year": null,
+      "population": null,
+      "walled_area_ha": 7.0,
+      "evidence_type": "archaeological_area",
+      "source_file": "3. East Africa/Swahili Coast/Swahili Coast Texts/The Rise and Fall of Swahili States.pdf"
+    },
+    {
+      "settlement_name": "Tabora",
+      "country_or_region": "Tanzania (Nyamwezi)",
+      "year": null,
+      "population": 20000,
+      "walled_area_ha": null,
+      "evidence_type": "archaeological_estimate",
+      "source_file": "5. General History/4. The Cambridge History of Africa/The Cambridge History of Africa Volume 5, From c. 1790 to c. 1870.pdf"
+    },
+    {
+      "settlement_name": "Ujiji",
+      "country_or_region": "Tanzania (Lake Tanganyika)",
+      "year": null,
+      "population": 8000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "9. Population/Population Texts/The Demographics of Empire, The Colonial Order and the Creation of Knowledge.pdf"
+    },
+    {
+      "settlement_name": "Ujiji",
+      "country_or_region": "Tanzania (Lake Tanganyika)",
+      "year": null,
+      "population": 20000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "9. Population/Population Texts/The Demographics of Empire, The Colonial Order and the Creation of Knowledge.pdf"
+    },
+    {
+      "settlement_name": "Ungwana",
+      "country_or_region": "Kenya (Swahili)",
+      "year": null,
+      "population": null,
+      "walled_area_ha": 18.21,
+      "evidence_type": "archaeological_area",
+      "source_file": "3. East Africa/Swahili Coast/Swahili Coast Texts/The Rise and Fall of Swahili States.pdf"
+    },
+    {
+      "settlement_name": "Zanzibar",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": null,
+      "population": 10500,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "5. General History/9. General/Africa and the Africans in the 19th Century.pdf"
+    },
+    {
+      "settlement_name": "Zanzibar",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": null,
+      "population": 70000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "5. General History/1. Encyclopedias/Encyclopedia of African Nations and Civilizations.pdf"
+    },
+    {
+      "settlement_name": "Zanzibar",
+      "country_or_region": "Tanzania (Swahili)",
+      "year": null,
+      "population": 70000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "5. General History/1. Encyclopedias/Encyclopedia of the Peoples of Africa and the Middle East.pdf"
+    },
+    {
+      "settlement_name": "Dithakong",
+      "country_or_region": "South Africa (Tswana)",
+      "year": null,
+      "population": 17500,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "6. Cities/City Texts/Spatio-Temporal Boundaries of African Civilizations Reconsidered, Part 2.pdf"
+    },
+    {
+      "settlement_name": "Dithakong",
+      "country_or_region": "South Africa (Tswana)",
+      "year": null,
+      "population": 12500,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "5. General History/9. General/Africa and the Africans in the 19th Century.pdf"
+    },
+    {
+      "settlement_name": "Great Zimbabwe",
+      "country_or_region": "Zimbabwe",
+      "year": 1000,
+      "population": 20000,
+      "walled_area_ha": null,
+      "evidence_type": "historical_synthesis",
+      "source_file": "4. Central and Southern Africa/Central and Southern Africa Texts/What Was the Population of Great Zimbabwe CE 1000 ± 1800.pdf"
+    }
+  ],
+  "arf_regional_tables": [
+    {
+      "table_id": "Precolonial_African_Urban_Density_Benchmarks",
+      "title": "Preindustrial African urban density & Yoruba ethnographic area-to-population calibrations",
+      "source_file": "6. Cities/City Texts/Urbanism in the Preindustrial World, Precolonial African Cities, Size and Density.pdf",
+      "method": "PyMuPDF extraction pp. 10-13 (Storey 1992 59-city African sample; Agbaje-Williams 1980 Igboho transect calibration)",
+      "units": "persons per sq km / sq m per person",
+      "cites_banned_compendium": false,
+      "rows": [
+        {
+          "benchmark": "Storey (1992) 59 preindustrial African cities",
+          "mean_pop_or_density": 12724,
+          "median": 10000,
+          "min": 1250,
+          "max": 57735
+        },
+        {
+          "benchmark": "Igboho Yoruba ethnographic survey (5 zones, 69.5 ha, 324 houses, 2,470 rooms, 4,153 persons)",
+          "sq_m_per_person_options": [
+            167,
+            143,
+            114
+          ],
+          "implied_persons_per_ha": [
+            60,
+            70,
+            88
+          ]
+        }
+      ]
+    }
+  ],
+  "bib_stats": {
+    "total_keys": 23,
+    "unique_keys": 23,
+    "linked_entries": 23,
+    "linked_pct": 100.0,
+    "distinct_publishers": 15,
+    "top_author": "chirikure",
+    "max_author_share": 0.087,
+    "top_publisher": "plos one",
+    "max_publisher_share": 0.2174,
+    "zenodo_count": 0,
+    "crowd_count": 0
+  },
+  "bib_keys": [
+    {
+      "key": "ShadreckChiri1800WhatWas",
+      "author": "Shadreck Chirikure, Thomas Moultrie, Foreman Bandama, Collett Dandara, Munyaradz",
+      "year": "1800",
+      "title": "What was the population of Great Zimbabwe (CE1000 -- 1800)?",
+      "journal_or_publisher": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0178335",
+      "url": "https://doi.org/10.1371/journal.pone.0178335"
+    },
+    {
+      "key": "CoqueryVidrovitch2005BantuCities",
+      "author": "Catherine Coquery-Vidrovitch",
+      "year": "2005",
+      "title": "The History of African Cities South of the Sahara: Bantu Cities",
+      "journal_or_publisher": "Markus Wiener Publishers",
+      "doi": "",
+      "url": "https://scholar.google.com/scholar?q=The%20History%20of%20African%20Cities%20South%20of%20the%20Sahara%2C%20Bantu%20Cities"
+    },
+    {
+      "key": "Chirikure2019NewPerspectives",
+      "author": "Shadreck Chirikure",
+      "year": "2019",
+      "title": "New Perspectives on the Political Economy of Great Zimbabwe",
+      "journal_or_publisher": "Journal of Archaeological Research",
+      "doi": "10.1007/s10814-019-09133-w",
+      "url": "https://doi.org/10.1007/s10814-019-09133-w"
+    },
+    {
+      "key": "Spear2000EarlySwahili",
+      "author": "Thomas Spear",
+      "year": "2000",
+      "title": "Early Swahili History Reconsidered",
+      "journal_or_publisher": "The International Journal of African Historical Studies",
+      "doi": "",
+      "url": "https://www.jstor.org/stable/220649"
+    },
+    {
+      "key": "Chirikure2014MapelaHill",
+      "author": "Shadreck Chirikure and Munyaradzi Manyanga and A. Mark Pollard and Foreman Banda",
+      "year": "2014",
+      "title": "Zimbabwe Culture before Mapungubwe: New Evidence from Mapela Hill, South-Western Zimbabwe",
+      "journal_or_publisher": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0111224",
+      "url": "https://doi.org/10.1371/journal.pone.0111224"
+    },
+    {
+      "key": "Thornton1982TheKingdom",
+      "author": "John K. Thornton",
+      "year": "1982",
+      "title": "The Kingdom of Kongo, ca. 1390-1678. The Development of an African Social Formation (Le royaume du Kongo, ca. 1390-1678. Développe",
+      "journal_or_publisher": "Cahiers d'Études Africaines",
+      "doi": "",
+      "url": "https://www.jstor.org/stable/4391812"
+    },
+    {
+      "key": "Russell2014ModellingThe",
+      "author": "Thembi Russell and Fabio Silva and James Steele",
+      "year": "2014",
+      "title": "Modelling the Spread of Farming in the Bantu-Speaking Regions of Africa: An Archaeology-Based Phylogeography",
+      "journal_or_publisher": "PLoS ONE",
+      "doi": "10.1371/journal.pone.0087854",
+      "url": "https://doi.org/10.1371/journal.pone.0087854"
+    },
+    {
+      "key": "Stephens2023ReconstructingThe",
+      "author": "Jay Stephens and David Killick and Shadreck Chirikure",
+      "year": "2023",
+      "title": "Reconstructing the geological provenance and long-distance movement of rectangular, fishtail, and croisette copper ingots in Iron ",
+      "journal_or_publisher": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0282660",
+      "url": "https://doi.org/10.1371/journal.pone.0282660"
+    },
+    {
+      "key": "Lubao2023FishingSongs",
+      "author": "Claudia B. Lubao and Elgidius B. Ichumbaki",
+      "year": "2023",
+      "title": "Fishing Songs from Kilwa Kisiwani, Tanzania: A Case Study of Intangible Maritime Cultural Heritage on the Swahili Coast",
+      "journal_or_publisher": "Journal of Maritime Archaeology",
+      "doi": "10.1007/s11457-023-09356-5",
+      "url": "https://doi.org/10.1007/s11457-023-09356-5"
+    },
+    {
+      "key": "Alders2026TownlandsThe",
+      "author": "Wolfgang Alders",
+      "year": "2026",
+      "title": "Townlands of the Swahili Coast: A Framework for Compact, High-Density Tropical Urbanism on Eastern Africa’s Indian Ocean Rim",
+      "journal_or_publisher": "Journal of Archaeological Research",
+      "doi": "10.1007/s10814-025-09218-9",
+      "url": "https://doi.org/10.1007/s10814-025-09218-9"
+    },
+    {
+      "key": "Tallman2023WholeGenomes",
+      "author": "Sam Tallman and Maria das Dores Sungo and Sílvio Saranga and Sandra Beleza",
+      "year": "2023",
+      "title": "Whole genomes from Angola and Mozambique inform about the origins and dispersals of major African migrations",
+      "journal_or_publisher": "Nature Communications",
+      "doi": "10.1038/s41467-023-43717-x",
+      "url": "https://doi.org/10.1038/s41467-023-43717-x"
+    },
+    {
+      "key": "Vicente2021MaleBiased",
+      "author": "Mário Vicente and Imke Lankheet and Thembi Russell and Nina Hollfelder and Vinet",
+      "year": "2021",
+      "title": "Male-biased migration from East Africa introduced pastoralism into southern Africa",
+      "journal_or_publisher": "BMC Biology",
+      "doi": "10.1186/s12915-021-01193-z",
+      "url": "https://doi.org/10.1186/s12915-021-01193-z"
+    },
+    {
+      "key": "Seidensticker2025SurveyFrom",
+      "author": "Dirk Seidensticker and Katharina V. M Jungnickel and Roger Kidebua",
+      "year": "2025",
+      "title": "Survey from Mbankana to Bandundu",
+      "journal_or_publisher": "Routledge",
+      "doi": "10.4324/9781032658148-19",
+      "url": "https://doi.org/10.4324/9781032658148-19"
+    },
+    {
+      "key": "Doman2025HumanRemains",
+      "author": "Jessamy H. Doman",
+      "year": "2025",
+      "title": "Human Remains from the Late Stone Age Site of Luani",
+      "journal_or_publisher": "Routledge",
+      "doi": "10.4324/9781032658148-26",
+      "url": "https://doi.org/10.4324/9781032658148-26"
+    },
+    {
+      "key": "Nziem2025TowardsOral",
+      "author": "Isidore Ndaywel è Nziem and Igor Matonda Sakala",
+      "year": "2025",
+      "title": "Towards an Oral History of Kwilu-Kasai Peoples",
+      "journal_or_publisher": "Routledge",
+      "doi": "10.4324/9781032658148-6",
+      "url": "https://doi.org/10.4324/9781032658148-6"
+    },
+    {
+      "key": "Coutros2025SurveyAnd",
+      "author": "Peter R. Coutros and Igor Matonda Sakala and Isidore Nkanu Tsatsa",
+      "year": "2025",
+      "title": "Survey and Excavations in the Idiofa Region",
+      "journal_or_publisher": "Routledge",
+      "doi": "10.4324/9781032658148-16",
+      "url": "https://doi.org/10.4324/9781032658148-16"
+    },
+    {
+      "key": "Huffman2011DebatingGreat",
+      "author": "THOMAS N. HUFFMAN",
+      "year": "2011",
+      "title": "DEBATING GREAT ZIMBABWE",
+      "journal_or_publisher": "The South African Archaeological Bulletin",
+      "doi": "",
+      "url": "https://www.jstor.org/stable/41408530"
+    },
+    {
+      "key": "Mukwende2017ArchaeologicalStudy",
+      "author": "Tawanda Mukwende",
+      "year": "2017",
+      "title": "An archaeological study of the Zimbabwe Culture capital of Khami, southwestern Zimbabwe",
+      "journal_or_publisher": "Azania: Archaeological Research in Africa",
+      "doi": "10.1080/0067270x.2016.1261812",
+      "url": "https://doi.org/10.1080/0067270x.2016.1261812"
+    },
+    {
+      "key": "Runfola2020GeoBoundaries",
+      "author": "Runfola, Daniel and Anderson, Austin and Baier, Heather and Crittenden, Matt and",
+      "year": "2020",
+      "title": "geoBoundaries: A Global Database of Political Administrative Boundaries",
+      "journal_or_publisher": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0231866",
+      "url": "https://doi.org/10.1371/journal.pone.0231866"
+    },
+    {
+      "key": "Bostoen2018BantuFirst",
+      "author": "Bostoen, Koen and Clist, Bernard and Doumenge, Charles and Grollemund, Rebecca a",
+      "year": "2015",
+      "title": "Middle to Late Holocene Paleoclimatic Change and the Early Bantu Expansion in the Rain Forests of Western Central Africa",
+      "journal_or_publisher": "Current Anthropology",
+      "doi": "10.1086/681436",
+      "url": "https://doi.org/10.1086/681436"
+    },
+    {
+      "key": "Cornelissen2016RMCA",
+      "author": "Royal Museum for Central Africa (RMCA Tervuren)",
+      "year": "2023",
+      "title": "Archive of Central African Archaeological Sites and Radiocarbon Records (ADRAC / BantuFirst)",
+      "journal_or_publisher": "Royal Museum for Central Africa, Tervuren",
+      "doi": "",
+      "url": "https://www.africamuseum.be/en/research/discover/projects/bantufirst"
+    },
+    {
+      "key": "Connah2001AfricanCivilizations",
+      "author": "Connah, Graham",
+      "year": "2001",
+      "title": "African Civilizations: An Archaeological Perspective",
+      "journal_or_publisher": "Cambridge University Press",
+      "doi": "10.1017/CBO9780511800245",
+      "url": "https://doi.org/10.1017/CBO9780511800245"
+    },
+    {
+      "key": "BIRD2022P3K14C",
+      "author": "Bird, Darcy and Miranda, Lux and Vander Linden, Marc and Robinson, Erick and Boc",
+      "year": "2022",
+      "title": "p3k14c, a Synthetic Global Database of Archaeological Radiocarbon Dates",
+      "journal_or_publisher": "Scientific Data",
+      "doi": "10.1038/s41597-022-01118-7",
+      "url": "https://doi.org/10.1038/s41597-022-01118-7"
+    }
+  ]
+}

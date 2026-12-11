@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:24:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Early Modern Sahel and Sudan (1500AD-1898) equal-area map renders ten historical Sahelian and Sudanic state territories (Trarza, Futa Toro/Segou, Pashalik of Timbuktu, Mossi, Sokoto Caliphate, Kanem-Bornu, Wadai, Darfur, Funj/Mahdist, Bahr el Ghazal) with zero modern borders, a three-column bottom legend, and seven clearly separated white-boxed callouts (Nioro du Sahel, Niani, Gao, Kano, Birnin Gazargamu, Omdurman, Gonder).",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Sahel and Sudan trajectories show A. Regional & Urban Population on 1M and 10M log ticks with clear separation between total and attested urban curves, B. Attested Settlement Count rising from 64 to a peak near 320 on 0 to 320 ticks with headroom near 380, and C. Leading Urban Centres tracking Omdurman (150k), Nioro du Sahel (95k), Gao (70k), Birnin Gazargamu (63k) and Gonder (63k) on 0 to 160k ticks.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=397) renders observed settlements along an OLS regression line (q=0,77, R^2=0,98) and Zipf slope (q=1) on plain human log ticks (1 to 100; 1k to 100k); right Sub-Regional Density in 1890 ranks ten bars with European decimal labels led by Mossi Kingdoms, Kong (4,92) and Sokoto Caliphate (4,71) down to Pashalik of Timbuktu, Massina (0,48) on 0 to 6 ticks.",
+      "approved": true
+    }
+  ]
+}

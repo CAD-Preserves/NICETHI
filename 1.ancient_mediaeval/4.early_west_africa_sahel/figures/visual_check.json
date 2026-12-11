@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:24:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Early West Africa and the Sahel States (1000BC-1500AD) equal-area vector map renders eleven historical imperial and regional polygons (Wagadou, Mali, Songhai, Kanem-Bornu, Hausa Bakwai, Ile-Ife/Benin, Nok-Jos, Mossi, Proto-Akan, Jolof, Tuareg Air) with zero modern borders, crisp Niger-Senegal-Volta hydrology, a four-column bottom legend, and seven cleanly separated callouts (Niani, Djenné, Gao, Kano, Ile-Ife, Benin City, Nembe).",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Sahelian trend layout displays A. Regional & Urban Population advancing smoothly across 10k to 10M log ticks, B. Attested Settlement Count peaking near 180 on 0 to 200 ticks with generous headroom, and C. Leading Urban Centres tracking Ile-Ife (peaking near 88k), Gao (55k), Benin City (48k), Djenné (41k) and Niani (38k) on 0 to 100k ticks with clear top-left legends.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=226) shows observed settlements closely tracking an OLS fit (q=0,87, R^2=0,99) beside the Zipf reference (q=1) on 1 to 100 and 100 to 100k log ticks; right Sub-Regional Density in 1500AD ranks ten bars with European decimals from Ile-Ife, Benin, Igbo-Ukwu (12) and Nok-Jos Plateau (4,81) down to Songhai Gao, Timbuktu (0,41) on 0 to 12 ticks.",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "frontier": "HANDBOOK <-> NICETHI (Mauritania-Mali-Niger-Chad-Sudan)",
+  "max_ribbon_width_px": 34,
+  "screen_len_px": 16.0,
+  "harmonised_rasters": 77,
+  "probe_years": {
+    "-2000": {
+      "active_ribbon_px": 11748,
+      "before": {
+        "pairs": 646,
+        "p50_dex": 0.6279,
+        "p95_dex": 1.0508
+      },
+      "after": {
+        "pairs": 646,
+        "p50_dex": 0.6252,
+        "p95_dex": 0.8061
+      }
+    },
+    "0": {
+      "active_ribbon_px": 12530,
+      "before": {
+        "pairs": 662,
+        "p50_dex": 0.365,
+        "p95_dex": 1.0194
+      },
+      "after": {
+        "pairs": 662,
+        "p50_dex": 0.3563,
+        "p95_dex": 0.8166
+      }
+    },
+    "1000": {
+      "active_ribbon_px": 14641,
+      "before": {
+        "pairs": 754,
+        "p50_dex": 0.4447,
+        "p95_dex": 1.1913
+      },
+      "after": {
+        "pairs": 754,
+        "p50_dex": 0.4159,
+        "p95_dex": 0.909
+      }
+    },
+    "1500": {
+      "active_ribbon_px": 15466,
+      "before": {
+        "pairs": 767,
+        "p50_dex": 0.412,
+        "p95_dex": 1.1944
+      },
+      "after": {
+        "pairs": 767,
+        "p50_dex": 0.3626,
+        "p95_dex": 0.9121
+      }
+    },
+    "1800": {
+      "active_ribbon_px": 18194,
+      "before": {
+        "pairs": 842,
+        "p50_dex": 0.336,
+        "p95_dex": 1.0389
+      },
+      "after": {
+        "pairs": 844,
+        "p50_dex": 0.1922,
+        "p95_dex": 0.7983
+      }
+    },
+    "1900": {
+      "active_ribbon_px": 17681,
+      "before": {
+        "pairs": 832,
+        "p50_dex": 0.3424,
+        "p95_dex": 1.1579
+      },
+      "after": {
+        "pairs": 833,
+        "p50_dex": 0.2106,
+        "p95_dex": 0.8627
+      }
+    }
+  }
+}
