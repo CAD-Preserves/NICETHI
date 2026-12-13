@@ -219,7 +219,11 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
      *
      * @returns {Object}
      */
-    static run () {
+    static run (arg0_options) {
+      //Convert from parameters
+      let options = (arg0_options) ? arg0_options : {};
+      let only_years = (Array.isArray(options.only_years) && options.only_years.length > 0) ?
+        options.only_years.map((y) => parseInt(y, 10)).filter(Number.isFinite) : null;
       //Declare local instance variables
       let { PNG } = require("pngjs");
       let mrt_mask_p = path.resolve(this.PROJECT_ROOT, "histmap/2.data_cleaning/population_Stadester/config/temporal_masks/mrt_iso3_mask.png");
@@ -320,7 +324,10 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
           }
         }
 
-        let raster_meta = ViscountHUResidualKriging.generateAllBenchmarkPopulationRasters(surface, { is_polynesia: false });
+        let raster_meta = ViscountHUResidualKriging.generateAllBenchmarkPopulationRasters(surface, {
+          is_polynesia: false,
+          ...(only_years ? { only_years: only_years } : {})
+        });
 
         if (surface.hab_cache && typeof surface.hab_cache.clear === "function") surface.hab_cache.clear();
         let diag = ViscountMaternKriging.F_exportBenchmarkRastersAndDiagnostics(surface);
@@ -342,7 +349,11 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
 }
 
 if (require.main === module) {
-  let res = global.NicethiKrigingRunner.run();
+  let cli_years_arg = process.argv.find(function (arg0_a) { return arg0_a.startsWith("--years="); });
+  let cli_only_years = cli_years_arg ?
+    cli_years_arg.slice(8).split(",").map(function (arg0_x) { return parseInt(arg0_x.trim(), 10); }).filter(Number.isFinite) :
+    null;
+  let res = global.NicethiKrigingRunner.run({ only_years: cli_only_years });
 
   console.log(JSON.stringify({
     elapsed_seconds: res.elapsed_seconds,
